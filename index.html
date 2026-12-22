@@ -342,44 +342,47 @@
     .stale-banner{background:rgba(239,68,68,.10)!important;border-color:rgba(239,68,68,.5)!important;color:#FCA5A5!important}
     .stale-banner i{color:#F87171}
     /* ---------- Week cards (phone-first, one image per week) ---------- */
-    .rc-sheet{box-sizing:border-box;width:1080px;min-height:1350px;padding:46px 44px 34px;position:relative;display:flex;flex-direction:column;color:#F8F4E8;font-family:Manrope,sans-serif;background:radial-gradient(760px 460px at 50% -4%,var(--accglow,rgba(232,185,60,.26)),transparent 65%),radial-gradient(620px 620px at 100% 100%,var(--accglow2,rgba(47,107,255,.16)),transparent 70%),linear-gradient(170deg,var(--pbase,#0B1630) 0%,#0A1424 50%,#050810 100%);border:6px solid var(--acc,#C8A456)}
+    .rc-sheet{box-sizing:border-box;width:1080px;min-height:1350px;padding:40px 42px 30px;position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;color:#fff;font-family:Manrope,sans-serif;background:radial-gradient(820px 520px at 50% 14%,var(--accglow,rgba(47,123,255,.45)),transparent 70%),linear-gradient(180deg,var(--pbase,#08122E) 0%,#0B1838 40%,#050A18 100%)}
     .rc-sheet *{box-sizing:border-box}
+    .rc-sheet::after{content:"";position:absolute;inset:14px;border:3px solid var(--acc,#E8B93C);border-radius:26px;opacity:.75;pointer-events:none}
+    .rc-art{position:absolute;left:0;z-index:-1}
+    .rc-art-top{top:0}
+    .rc-art-bottom{bottom:0}
     .rc-top{display:flex;flex-direction:column;align-items:center;text-align:center}
-    .rc-logo{width:132px;height:132px;flex:none;border-radius:50%;border:5px solid var(--acc2,#E3C677);background:#0B1A16;display:flex;align-items:center;justify-content:center;overflow:hidden;font:700 38px/1 Fraunces,serif;color:var(--acc2,#E3C677)}
+    .rc-logo{width:128px;height:128px;flex:none;border-radius:50%;border:6px solid #F6D77A;background:#0B1A2E;display:flex;align-items:center;justify-content:center;overflow:hidden;font:700 36px/1 Fraunces,serif;color:#F6D77A;box-shadow:0 7px 0 #8A6314,0 18px 30px rgba(0,0,0,.6),0 0 50px rgba(246,215,122,.45)}
     .rc-logo img{width:100%;height:100%;object-fit:cover;display:block}
-    .rc-title{margin-top:14px;font:900 62px/1.08 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.03em}
-    .rc-tag{margin-top:4px;font:600 19px/1.3 Manrope,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#B9C7D6}
-    .rc-banner{display:flex;align-items:stretch;justify-content:space-between;margin-top:24px;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#FBE7A1,#E0AE33);color:#0B1630}
-    .rc-rname{flex:none;padding:14px 34px;background:#050B1A;color:var(--acc2l,#FBE7A1);font:900 68px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
-    .rc-rdate{display:flex;flex-direction:column;justify-content:center;align-items:flex-end;padding:0 30px;text-align:right}
-    .rc-rdate span{font:800 19px/1.3 Manrope,sans-serif;letter-spacing:.3em;text-transform:uppercase}
-    .rc-rdate b{font:900 46px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;white-space:nowrap}
-    .rc-list{display:flex;flex-direction:column;justify-content:center;gap:18px;margin-top:24px;flex:1}
-    .rc-match{border:2px solid rgba(255,255,255,.14);border-radius:24px;background:rgba(255,255,255,.05);overflow:hidden}
-    .rc-strip{display:flex;align-items:center;justify-content:space-between;padding:8px 24px;background:rgba(255,255,255,.07);font:800 18px/1.4 Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase}
-    .rc-mno{color:var(--acc2,#E3C677);white-space:nowrap}
-    .rc-pool{color:#D6DEE8;white-space:nowrap}
-    .rc-teams{display:grid;grid-template-columns:minmax(0,1fr) 170px minmax(0,1fr);align-items:stretch}
-    .rc-team{display:flex;align-items:center;gap:18px;min-width:0;padding:16px 20px;background:linear-gradient(90deg,color-mix(in srgb,var(--c) 42%,transparent),transparent)}
-    .rc-away{flex-direction:row-reverse;text-align:right;background:linear-gradient(270deg,color-mix(in srgb,var(--c) 42%,transparent),transparent)}
-    .rc-crest{width:108px;height:108px;flex:none;border-radius:50%;border:4px solid var(--c);display:flex;align-items:center;justify-content:center;overflow:hidden;background:#0B1224;color:#fff;font:800 28px Manrope,sans-serif}
+    .rc-title{margin-top:18px;font:900 58px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.03em;text-shadow:0 2px 0 #9DB1D6,0 4px 0 #5C719B,0 6px 0 #2D3E66,0 12px 18px rgba(0,0,0,.7)}
+    .rc-tag{margin-top:6px;font:700 17px/1.3 Manrope,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#CFE0FF}
+    .rc-hero{display:flex;align-items:center;justify-content:center;gap:30px;margin-top:8px;height:190px}
+    .rc-heroball{width:132px;height:132px;filter:drop-shadow(0 16px 14px rgba(0,0,0,.6))}
+    .rc-stumps{width:132px;display:flex;justify-content:center;transform:rotate(5deg)}
+    .rc-rname{font:italic 900 156px/1.15 'Barlow Condensed',sans-serif;text-transform:uppercase;white-space:nowrap;padding:0 14px;color:#FFDF7E;text-shadow:0 1px 0 #E9B93C,0 3px 0 #D29E27,0 5px 0 #B98616,0 7px 0 #9C6E0D,0 9px 0 #7E5708,0 11px 0 #5F4004,0 13px 0 #402A02,0 24px 28px rgba(0,0,0,.75),0 0 60px rgba(255,196,60,.35)}
+    .rc-rdate{align-self:center;margin-top:4px;padding:9px 46px;font:800 34px/1.3 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.14em;white-space:nowrap;background:linear-gradient(180deg,#E8323F,#A30F1C);clip-path:polygon(24px 0,100% 0,calc(100% - 24px) 100%,0 100%)}
+    .rc-list{display:flex;flex-direction:column;justify-content:center;gap:26px;margin-top:30px;flex:1}
+    .rc-match{filter:drop-shadow(0 16px 16px rgba(0,0,0,.55))}
+    .rc-plate{position:relative;display:grid;grid-template-columns:1fr 1fr;height:150px;border-radius:22px;border:3px solid rgba(255,255,255,.55);background:#0B1530;box-shadow:0 9px 0 #020611}
+    .rc-team{display:flex;align-items:center;gap:16px;min-width:0;padding:6px 72px 0 18px;border-radius:19px 0 0 19px;background:linear-gradient(180deg,rgba(255,255,255,.24) 0%,rgba(255,255,255,.04) 46%,rgba(0,0,0,.34) 100%),linear-gradient(100deg,var(--c) 0%,color-mix(in srgb,var(--c) 55%,#0B1530) 55%,#0B1530 100%)}
+    .rc-away{flex-direction:row-reverse;text-align:right;padding:6px 18px 0 72px;border-radius:0 19px 19px 0;background:linear-gradient(180deg,rgba(255,255,255,.24) 0%,rgba(255,255,255,.04) 46%,rgba(0,0,0,.34) 100%),linear-gradient(260deg,var(--c) 0%,color-mix(in srgb,var(--c) 55%,#0B1530) 55%,#0B1530 100%)}
+    .rc-crest{width:112px;height:112px;flex:none;padding:6px;border-radius:50%;background:linear-gradient(145deg,#FFFFFF 0%,#C9D2E3 35%,#6C7891 70%,#E8EDF7 100%);box-shadow:0 7px 0 rgba(0,0,0,.5),0 12px 18px rgba(0,0,0,.45)}
+    .rc-crest>span{width:100%;height:100%;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 28%,#24365F,#070D1F 75%);font:800 27px Manrope,sans-serif}
     .rc-crest img{width:100%;height:100%;object-fit:cover;display:block}
-    .rc-name{flex:1;min-width:0;font:800 36px/1.12 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;overflow-wrap:break-word}
-    .rc-mid{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 0}
-    .rc-time{font:900 46px/1.1 'Barlow Condensed',sans-serif;color:#fff;white-space:nowrap}
-    .rc-ampm{font:800 16px/1.3 Manrope,sans-serif;letter-spacing:.2em;color:#B9C7D6}
-    .rc-vs{margin-top:8px;padding:2px 16px;border-radius:999px;background:var(--acc,#E0AE33);color:#0B1630;font:900 24px/1.3 'Barlow Condensed',sans-serif}
-    .rc-venue{padding:9px 24px;border-top:1px solid rgba(255,255,255,.1);text-align:center;font:600 20px/1.3 Manrope,sans-serif;color:#C9D4E4}
-    .rc-dense .rc-list{gap:10px}
-    .rc-dense .rc-crest{width:76px;height:76px}
-    .rc-dense .rc-team{padding:8px 16px}
-    .rc-dense .rc-name{font-size:30px}
-    .rc-dense .rc-time{font-size:34px}
-    .rc-dense .rc-vs{display:none}
-    .rc-foot{margin-top:24px;padding-top:16px;border-top:2px solid var(--acc66,rgba(200,164,86,.35));display:flex;justify-content:space-between;gap:16px;font:600 20px Manrope,sans-serif;color:#B9C7D6}
-    .rc-foot b{color:var(--acc2,#E3C677)}
+    .rc-name{flex:1;min-width:0;font:italic 900 40px/1.08 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em;overflow-wrap:break-word;text-shadow:0 3px 0 rgba(0,0,0,.55),0 6px 12px rgba(0,0,0,.5)}
+    .rc-ball{position:absolute;left:50%;top:50%;width:108px;height:108px;margin:-54px 0 0 -54px;filter:drop-shadow(0 10px 10px rgba(0,0,0,.65))}
+    .rc-ball b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:italic 900 46px/1 'Barlow Condensed',sans-serif;text-shadow:0 3px 0 #4A0509,0 0 14px rgba(0,0,0,.7)}
+    .rc-mno,.rc-pool{position:absolute;top:-15px;padding:3px 18px;border-radius:8px;font:800 15px/1.4 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;box-shadow:0 4px 0 rgba(0,0,0,.45)}
+    .rc-mno{left:22px;background:linear-gradient(180deg,#FFE9A8,#E0AE33);color:#14100A}
+    .rc-pool{right:22px;background:linear-gradient(180deg,#FFFFFF,#C9D2E3);color:#0B1530}
+    .rc-info{position:relative;display:flex;justify-content:center;align-items:center;gap:18px;width:max-content;max-width:92%;margin:9px auto 0;padding:5px 30px 7px;border-radius:0 0 18px 18px;background:linear-gradient(180deg,#1B2A4F,#0A1228);border:2px solid rgba(255,255,255,.22);border-top:0}
+    .rc-info b{font:900 32px/1.2 'Barlow Condensed',sans-serif;color:#FFDF7E;white-space:nowrap}
+    .rc-info span{min-width:0;font:700 19px/1.3 Manrope,sans-serif;color:#DCE7FF;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .rc-dense .rc-list{gap:20px}
+    .rc-dense .rc-plate{height:104px}
+    .rc-dense .rc-crest{width:80px;height:80px}
+    .rc-dense .rc-name{font-size:32px}
+    .rc-dense .rc-ball{transform:scale(.72)}
+    .rc-foot{margin-top:30px;padding:12px 24px;border-radius:16px;background:rgba(3,8,20,.82);border:2px solid rgba(246,215,122,.4);display:flex;justify-content:space-between;gap:16px;font:700 20px Manrope,sans-serif;color:#DCE7FF}
+    .rc-foot b{color:#F6D77A}
     .rc-foot span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-    .rc-export,.rc-export *{text-shadow:none!important}
     /* ---------- Pool draw card (export sheet) — phone-first portrait, 2 pool columns ---------- */
     .pc-sheet{box-sizing:border-box;width:1080px;padding:56px 44px 44px;position:relative;color:#F1ECDF;font-family:Manrope,sans-serif;background:radial-gradient(760px 420px at 50% -6%,var(--accglow,rgba(232,185,60,.22)),transparent 62%),radial-gradient(520px 520px at 100% 100%,var(--accglow2,rgba(47,107,255,.10)),transparent 70%),linear-gradient(170deg,var(--pbase,#0B1226) 0%,#0A1424 45%,#050810 100%);border:5px solid var(--acc,#C8A456)}
     .pc-sheet *{box-sizing:border-box}
@@ -3255,47 +3258,102 @@
       st.setProperty('--pbase', th.base);
     }
 
+    /* Hand-drawn SVG artwork for the week card: cricket ball, stumps, floodlit ground */
+    let artSeq = 0;
+    function ballSVG(size) {
+      const id = 'ball' + (++artSeq);
+      return `<svg width="${size}" height="${size}" viewBox="0 0 100 100">
+        <defs><radialGradient id="${id}" cx="34%" cy="28%" r="78%"><stop offset="0" stop-color="#FF7A6B"/><stop offset=".3" stop-color="#D8232A"/><stop offset=".75" stop-color="#8E0F18"/><stop offset="1" stop-color="#3D0408"/></radialGradient></defs>
+        <circle cx="50" cy="50" r="48" fill="url(#${id})"/>
+        <g fill="none" transform="rotate(-32 50 50)">
+          <path d="M3 50 Q50 62 97 50" stroke="#5A060C" stroke-width="9"/>
+          <path d="M4 46 Q50 58 96 46M4 54 Q50 66 96 54" stroke="#FBE9C6" stroke-width="2.2" stroke-dasharray="3.5 3"/>
+          <path d="M3 50 Q50 62 97 50" stroke="#FBE9C6" stroke-width="1"/>
+        </g>
+        <ellipse cx="34" cy="25" rx="17" ry="9" fill="#fff" opacity=".35" transform="rotate(-30 34 25)"/>
+      </svg>`;
+    }
+    function stumpsSVG() {
+      const id = 'wood' + (++artSeq);
+      const stump = x => `<rect x="${x}" y="24" width="13" height="136" rx="5" fill="url(#${id})"/>`;
+      return `<svg width="104" height="168" viewBox="0 0 104 168">
+        <defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="#8A5A1E"/><stop offset=".35" stop-color="#FFE3A3"/><stop offset="1" stop-color="#7A4A12"/></linearGradient></defs>
+        <ellipse cx="52" cy="160" rx="50" ry="7" fill="#000" opacity=".45"/>
+        ${stump(14)}${stump(46)}${stump(78)}
+        <rect x="16" y="13" width="36" height="9" rx="4" fill="url(#${id})"/><rect x="53" y="13" width="36" height="9" rx="4" fill="url(#${id})"/>
+      </svg>`;
+    }
+    function stadiumSVG() {
+      const id = 'sky' + (++artSeq);
+      const tower = (x, tilt) => {
+        let lamps = '';
+        for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) lamps += `<circle cx="${c * 25 - 50}" cy="${r * 23 - 23}" r="15" fill="url(#${id}g)"/><circle cx="${c * 25 - 50}" cy="${r * 23 - 23}" r="7" fill="#fff"/>`;
+        return `<path d="M${x - 6} 110 L${x - 16} 520 H${x + 16} L${x + 6} 110Z" fill="#1B2A4A"/>
+          <g transform="translate(${x} 92) rotate(${tilt})"><rect x="-70" y="-42" width="140" height="84" rx="10" fill="#0B1428" stroke="#3B4F78" stroke-width="3"/>${lamps}</g>`;
+      };
+      let crowd = '';
+      const tint = ['#F5D67B', '#7DD3FC', '#FFFFFF', '#FCA5A5', '#86EFAC'];
+      for (let i = 0; i < 520; i++) crowd += `<circle cx="${(i * 137.5) % 1080}" cy="${438 + (i * 53) % 88}" r="${1.4 + (i % 3) * .7}" fill="${tint[i % 5]}" opacity="${.18 + (i % 4) * .1}"/>`;
+      return `<svg class="rc-art rc-art-top" width="1080" height="560" viewBox="0 0 1080 560">
+        <defs>
+          <radialGradient id="${id}g"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#9CC8FF" stop-opacity="0"/></radialGradient>
+          <linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE6FF" stop-opacity=".34"/><stop offset="1" stop-color="#CFE6FF" stop-opacity="0"/></linearGradient>
+          <linearGradient id="${id}f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".5" stop-color="#050A18" stop-opacity=".85"/><stop offset="1" stop-color="#050A18" stop-opacity="0"/></linearGradient>
+        </defs>
+        <path d="M70 100 L430 560 L-80 560Z M70 100 L760 420 L560 560Z M1010 100 L650 560 L1160 560Z M1010 100 L320 420 L520 560Z" fill="url(#${id}b)"/>
+        <rect y="390" width="1080" height="170" fill="url(#${id}f)"/>
+        ${crowd}
+        ${tower(86, -12)}${tower(994, 12)}
+      </svg>`;
+    }
+    function groundSVG() {
+      const id = 'turf' + (++artSeq);
+      return `<svg class="rc-art rc-art-bottom" width="1080" height="330" viewBox="0 0 1080 330">
+        <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F7A3A" stop-opacity="0"/><stop offset=".4" stop-color="#1F7A3A" stop-opacity=".75"/><stop offset="1" stop-color="#0B3D1E"/></linearGradient></defs>
+        <path d="M-200 330 Q540 -10 1280 330Z" fill="url(#${id})"/>
+        <path d="M440 110 H640 L800 330 H280Z" fill="#C9A66B" opacity=".55"/>
+        <path d="M424 132 H656 M330 262 H750" stroke="#fff" stroke-width="4" opacity=".6"/>
+        <path d="M-40 300 Q540 20 1120 300" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="14 12" opacity=".35"/>
+      </svg>`;
+    }
+
     function buildRoundCard(round, totalRounds) {
       const T = RPL_STATE.tournament;
       const first = round.matches[0] || {};
       const hash = '#' + (T.name || 'League').replace(/[^A-Za-z0-9]+/g, '');
       const team = (t, side) => `
         <div class="rc-team rc-${side}" style="--c:${esc(t.color)}">
-          <span class="rc-crest">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : esc(t.code)}</span>
+          <span class="rc-crest"><span>${t.logo ? `<img src="${esc(t.logo)}" alt="">` : esc(t.code)}</span></span>
           <span class="rc-name">${esc(t.name)}</span>
         </div>`;
-      const rows = round.matches.map(m => {
-        const [clock, ampm] = fmtTime(m.time).split(' ');
-        return `
+      const rows = round.matches.map(m => `
         <div class="rc-match">
-          <div class="rc-strip">
+          <div class="rc-plate">
+            ${team(m.homeTeam, 'home')}${team(m.awayTeam, 'away')}
             <span class="rc-mno">Match ${m.matchNumber}</span>
             ${m.group ? `<span class="rc-pool">Pool ${esc(m.group)}</span>` : ''}
+            <div class="rc-ball">${ballSVG(108)}<b>VS</b></div>
           </div>
-          <div class="rc-teams">
-            ${team(m.homeTeam, 'home')}
-            <div class="rc-mid"><span class="rc-time">${esc(clock || '')}</span><span class="rc-ampm">${esc(ampm || '')}</span><span class="rc-vs">VS</span></div>
-            ${team(m.awayTeam, 'away')}
-          </div>
-          <div class="rc-venue">${esc(venueLabel(m))}</div>
-        </div>`;
-      }).join('');
+          <div class="rc-info"><b>${esc(fmtTime(m.time))}</b><span>${esc(venueLabel(m))}</span></div>
+        </div>`).join('');
       const d = new Date((first.rawDate || '') + 'T00:00:00');
-      const day = isNaN(d) ? '' : d.toLocaleDateString('en-GB', { weekday: 'long' });
-      const date = isNaN(d) ? (first.date || '') : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+      const date = isNaN(d) ? (first.date || '') : d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).replace(',', ' ·');
       const div = document.createElement('div');
       div.className = 'rc-sheet' + (round.matches.length > 6 ? ' rc-dense' : '');
       applyCardTheme(div);
       div.innerHTML = `
+        ${stadiumSVG()}${groundSVG()}
         <div class="rc-top">
           <div class="rc-logo">${T.logoBase64 ? `<img src="${esc(T.logoBase64)}" alt="">` : 'RPL'}</div>
           <div class="rc-title">${esc(T.name)}</div>
           <div class="rc-tag">${esc(T.tag)}</div>
         </div>
-        <div class="rc-banner">
-          <div class="rc-rname">Week ${round.roundNumber}</div>
-          <div class="rc-rdate"><span>${esc(day)}</span><b>${esc(date)}</b></div>
+        <div class="rc-hero">
+          <div class="rc-heroball">${ballSVG(132)}</div>
+          <div class="rc-rname" data-text="Week ${round.roundNumber}">Week ${round.roundNumber}</div>
+          <div class="rc-stumps">${stumpsSVG()}</div>
         </div>
+        <div class="rc-rdate">${esc(date)}</div>
         <div class="rc-list">${rows}</div>
         <div class="rc-foot"><span><b>Week ${round.roundNumber}</b> of ${totalRounds}</span><span>${esc(T.sponsors ? 'Sponsors: ' + T.sponsors : hash)}</span></div>`;
       return div;
@@ -4309,7 +4367,7 @@ async function downloadRoundImage(roundNumber, btn) {
 
     async function loadCardFonts() {
       if (!document.fonts) return;
-      const faces = ['600', '700', '800', '900'].map(w => `${w} 20px "Barlow Condensed"`).concat(['600', '700', '800'].map(w => `${w} 20px Manrope`));
+      const faces = ['600', '700', '800', '900', 'italic 900'].map(w => `${w} 20px "Barlow Condensed"`).concat(['600', '700', '800'].map(w => `${w} 20px Manrope`));
       try { await Promise.all(faces.map(f => document.fonts.load(f))); await document.fonts.ready; } catch (e) {}
     }
 
