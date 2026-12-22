@@ -341,39 +341,45 @@
     .preset-chip:hover{color:#fff;border-color:rgba(232,185,60,.5)}
     .stale-banner{background:rgba(239,68,68,.10)!important;border-color:rgba(239,68,68,.5)!important;color:#FCA5A5!important}
     .stale-banner i{color:#F87171}
-    /* ---------- Round cards (phone-first, one image per round) ---------- */
-    .rc-sheet{box-sizing:border-box;width:1080px;min-height:1350px;padding:50px 48px 38px;position:relative;display:flex;flex-direction:column;color:#F1ECDF;font-family:Manrope,sans-serif;background:radial-gradient(760px 420px at 50% -6%,var(--accglow,rgba(232,185,60,.22)),transparent 62%),radial-gradient(520px 520px at 100% 100%,var(--accglow2,rgba(47,107,255,.10)),transparent 70%),linear-gradient(170deg,var(--pbase,#0B1226) 0%,#0A1424 45%,#050810 100%);border:5px solid var(--acc,#C8A456)}
+    /* ---------- Week cards (phone-first, one image per week) ---------- */
+    .rc-sheet{box-sizing:border-box;width:1080px;min-height:1350px;padding:46px 44px 34px;position:relative;display:flex;flex-direction:column;color:#F8F4E8;font-family:Manrope,sans-serif;background:radial-gradient(760px 460px at 50% -4%,var(--accglow,rgba(232,185,60,.26)),transparent 65%),radial-gradient(620px 620px at 100% 100%,var(--accglow2,rgba(47,107,255,.16)),transparent 70%),linear-gradient(170deg,var(--pbase,#0B1630) 0%,#0A1424 50%,#050810 100%);border:6px solid var(--acc,#C8A456)}
     .rc-sheet *{box-sizing:border-box}
-    .rc-top{display:flex;align-items:center;gap:26px}
-    .rc-logo{width:112px;height:112px;flex:none;border-radius:50%;border:4px solid var(--acc2,#E3C677);background:#0B1A16;display:flex;align-items:center;justify-content:center;overflow:hidden;font:700 32px/1 Fraunces,serif;color:var(--acc2,#E3C677)}
-    .rc-logo img{width:100%;height:100%;object-fit:contain;padding:6px;display:block}
-    .rc-hd{min-width:0;flex:1}
-    .rc-eyebrow{font:800 18px Manrope,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--acc2,#E3C677)}
-    .rc-title{font:800 62px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.03em;margin-top:4px}
-    .rc-tag{margin-top:4px;font:600 20px/1.3 Manrope,sans-serif;color:#B9C7D6}
-    .rc-banner{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:26px;padding:10px 26px;border-radius:22px;border:2px solid var(--acc66,rgba(200,164,86,.45));background:linear-gradient(90deg,var(--acc55,rgba(232,185,60,.34)),var(--acc14,rgba(232,185,60,.08)))}
-    .rc-rname{font:800 60px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--acc2l,#FFF3C4)}
-    .rc-rdate{font:700 28px/1.2 Manrope,sans-serif;color:#fff;text-align:right}
-    .rc-list{display:flex;flex-direction:column;gap:12px;margin-top:22px;flex:1}
-    .rc-match{border:2px solid rgba(255,255,255,.10);border-radius:24px;background:rgba(255,255,255,.04);padding:12px 18px 14px}
-    .rc-meta{display:flex;align-items:center;gap:12px;margin-bottom:8px;font:700 21px/1.2 Manrope,sans-serif;color:#C9D4E4}
-    .rc-mno{color:var(--acc2,#E3C677);font-weight:800}
-    .rc-time{color:#fff;font-weight:800;font-size:26px}
-    .rc-venue{min-width:0;color:#B9C7D6;font-weight:600}
-    .rc-pitch{flex:none;padding:2px 12px;border-radius:8px;background:var(--acc66,rgba(200,164,86,.35));color:#fff;font:800 18px/1.3 Manrope,sans-serif;letter-spacing:.04em}
-    .rc-pool{margin-left:auto;flex:none;padding:3px 14px;border-radius:999px;border:2px solid var(--acc66,rgba(200,164,86,.5));color:var(--acc2,#E3C677);font:800 17px/1.3 Manrope,sans-serif;letter-spacing:.1em;text-transform:uppercase}
-    .rc-teams{display:grid;grid-template-columns:minmax(0,1fr) 84px minmax(0,1fr);align-items:center;gap:6px}
-    .rc-team{display:flex;align-items:center;gap:14px;min-width:0}
-    .rc-away{flex-direction:row-reverse;text-align:right}
-    .rc-crest{width:80px;height:80px;flex:none;border-radius:20px;border:3px solid;display:flex;align-items:center;justify-content:center;overflow:hidden;background:rgba(255,255,255,.06);font:800 24px Manrope,sans-serif}
+    .rc-top{display:flex;flex-direction:column;align-items:center;text-align:center}
+    .rc-logo{width:132px;height:132px;flex:none;border-radius:50%;border:5px solid var(--acc2,#E3C677);background:#0B1A16;display:flex;align-items:center;justify-content:center;overflow:hidden;font:700 38px/1 Fraunces,serif;color:var(--acc2,#E3C677)}
+    .rc-logo img{width:100%;height:100%;object-fit:cover;display:block}
+    .rc-title{margin-top:14px;font:900 62px/1.08 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.03em}
+    .rc-tag{margin-top:4px;font:600 19px/1.3 Manrope,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#B9C7D6}
+    .rc-banner{display:flex;align-items:stretch;justify-content:space-between;margin-top:24px;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#FBE7A1,#E0AE33);color:#0B1630}
+    .rc-rname{flex:none;padding:14px 34px;background:#050B1A;color:var(--acc2l,#FBE7A1);font:900 68px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+    .rc-rdate{display:flex;flex-direction:column;justify-content:center;align-items:flex-end;padding:0 30px;text-align:right}
+    .rc-rdate span{font:800 19px/1.3 Manrope,sans-serif;letter-spacing:.3em;text-transform:uppercase}
+    .rc-rdate b{font:900 46px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;white-space:nowrap}
+    .rc-list{display:flex;flex-direction:column;justify-content:center;gap:18px;margin-top:24px;flex:1}
+    .rc-match{border:2px solid rgba(255,255,255,.14);border-radius:24px;background:rgba(255,255,255,.05);overflow:hidden}
+    .rc-strip{display:flex;align-items:center;justify-content:space-between;padding:8px 24px;background:rgba(255,255,255,.07);font:800 18px/1.4 Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+    .rc-mno{color:var(--acc2,#E3C677);white-space:nowrap}
+    .rc-pool{color:#D6DEE8;white-space:nowrap}
+    .rc-teams{display:grid;grid-template-columns:minmax(0,1fr) 170px minmax(0,1fr);align-items:stretch}
+    .rc-team{display:flex;align-items:center;gap:18px;min-width:0;padding:16px 20px;background:linear-gradient(90deg,color-mix(in srgb,var(--c) 42%,transparent),transparent)}
+    .rc-away{flex-direction:row-reverse;text-align:right;background:linear-gradient(270deg,color-mix(in srgb,var(--c) 42%,transparent),transparent)}
+    .rc-crest{width:108px;height:108px;flex:none;border-radius:50%;border:4px solid var(--c);display:flex;align-items:center;justify-content:center;overflow:hidden;background:#0B1224;color:#fff;font:800 28px Manrope,sans-serif}
     .rc-crest img{width:100%;height:100%;object-fit:cover;display:block}
-    .rc-name{flex:1;min-width:0;font:800 32px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#F8F4E8;overflow-wrap:anywhere}
-    .rc-vs{text-align:center;font:italic 900 42px/1 'Barlow Condensed',sans-serif;color:#fff;padding-right:6px}
-    .rc-foot{margin-top:22px;padding-top:16px;border-top:2px solid var(--acc66,rgba(200,164,86,.35));display:flex;justify-content:space-between;gap:16px;font:600 20px Manrope,sans-serif;color:#B9C7D6}
+    .rc-name{flex:1;min-width:0;font:800 36px/1.12 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;overflow-wrap:break-word}
+    .rc-mid{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 0}
+    .rc-time{font:900 46px/1.1 'Barlow Condensed',sans-serif;color:#fff;white-space:nowrap}
+    .rc-ampm{font:800 16px/1.3 Manrope,sans-serif;letter-spacing:.2em;color:#B9C7D6}
+    .rc-vs{margin-top:8px;padding:2px 16px;border-radius:999px;background:var(--acc,#E0AE33);color:#0B1630;font:900 24px/1.3 'Barlow Condensed',sans-serif}
+    .rc-venue{padding:9px 24px;border-top:1px solid rgba(255,255,255,.1);text-align:center;font:600 20px/1.3 Manrope,sans-serif;color:#C9D4E4}
+    .rc-dense .rc-list{gap:10px}
+    .rc-dense .rc-crest{width:76px;height:76px}
+    .rc-dense .rc-team{padding:8px 16px}
+    .rc-dense .rc-name{font-size:30px}
+    .rc-dense .rc-time{font-size:34px}
+    .rc-dense .rc-vs{display:none}
+    .rc-foot{margin-top:24px;padding-top:16px;border-top:2px solid var(--acc66,rgba(200,164,86,.35));display:flex;justify-content:space-between;gap:16px;font:600 20px Manrope,sans-serif;color:#B9C7D6}
     .rc-foot b{color:var(--acc2,#E3C677)}
+    .rc-foot span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
     .rc-export,.rc-export *{text-shadow:none!important}
-    .rc-export .rc-name,.rc-export .rc-title,.rc-export .rc-rname{line-height:1.2!important}
-    .rc-export .rc-vs{line-height:1.2!important}
     /* ---------- Pool draw card (export sheet) — phone-first portrait, 2 pool columns ---------- */
     .pc-sheet{box-sizing:border-box;width:1080px;padding:56px 44px 44px;position:relative;color:#F1ECDF;font-family:Manrope,sans-serif;background:radial-gradient(760px 420px at 50% -6%,var(--accglow,rgba(232,185,60,.22)),transparent 62%),radial-gradient(520px 520px at 100% 100%,var(--accglow2,rgba(47,107,255,.10)),transparent 70%),linear-gradient(170deg,var(--pbase,#0B1226) 0%,#0A1424 45%,#050810 100%);border:5px solid var(--acc,#C8A456)}
     .pc-sheet *{box-sizing:border-box}
@@ -676,55 +682,152 @@
     html.light .hdr-steps .tab-btn:hover{background:#FBF7EA!important}
     html.light .hdr-steps .tab-btn.active{background:rgba(154,122,46,.16)!important;border-color:#9A7A2E!important}
     @media(max-width:640px){.hdr-steps .tab-btn{flex-direction:column!important;gap:3px!important;padding:.4rem .2rem!important}.hdr-steps .tab-btn .step-lbl{font-size:10px}.hdr-steps .stepper{gap:5px}}
-    /* A4 two-column full fixture sheet (1240 x 1754 = A4 @150dpi, exported at 2x) */
-    .a4-sheet{position:relative;box-sizing:border-box;width:1240px;height:1754px;padding:48px 52px 34px;display:flex;flex-direction:column;overflow:hidden;font-family:Manrope,sans-serif;color:#F1ECDF;background:radial-gradient(120% 55% at 50% 0%,#17387A 0%,#0A1B3D 48%,#050B1A 100%)}
-    .a4-sheet::after{content:"";position:absolute;inset:16px;border:2px solid rgba(232,185,60,.5);border-radius:20px;pointer-events:none}
-    .a4-head{flex:none;display:flex;align-items:center;justify-content:center;gap:44px;text-align:center}
+    /* A4 full fixture sheet (1240 x 1754 = A4 @150dpi, exported at 2x) */
+    .a4-sheet{position:relative;box-sizing:border-box;width:1240px;height:1754px;padding:46px 52px 34px;display:flex;flex-direction:column;overflow:hidden;font-family:Manrope,sans-serif;color:#F8F4E8;background:radial-gradient(120% 45% at 50% 0%,#1B3F85 0%,#0A1B3D 52%,#050B1A 100%)}
+    .a4-sheet *{box-sizing:border-box}
+    .a4-sheet::after{content:"";position:absolute;inset:16px;border:2px solid rgba(232,185,60,.55);border-radius:20px;pointer-events:none}
+    .a4-head{flex:none;display:flex;align-items:center;justify-content:center;gap:36px;text-align:center;padding-bottom:6px}
     .a4-htext{display:flex;flex-direction:column;align-items:center;min-width:0}
-    .a4-logo{flex:none;display:flex;justify-content:center;align-items:center}
-    .a4-logo img{max-height:210px;max-width:320px;object-fit:contain;border:0;border-radius:0;padding:0;background:none;box-shadow:none}
-    .a4-logo span{font:900 110px 'Barlow Condensed',sans-serif;color:#F6D77A}
-    .a4-title{font:900 108px/1 'Barlow Condensed',sans-serif;letter-spacing:.03em;text-transform:uppercase;color:#F6D77A;text-shadow:0 5px 0 #8A6314,0 12px 26px rgba(0,0,0,.45)}
-    .a4-pill{display:inline-block;margin-top:14px;padding:8px 46px 6px;border-radius:999px;background:linear-gradient(180deg,#FBE7A1,#E0AE33);color:#0B1B3A;font:800 38px/1.2 'Barlow Condensed',sans-serif;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 4px 0 #8A6314;max-width:100%;white-space:nowrap}
-    .a4-tag{margin-top:14px;font:600 18px Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#C9D6F2}
-    .a4-head.a4-compact{gap:28px}
-    .a4-head.a4-compact .a4-logo img{max-height:96px;max-width:170px}
-    .a4-head.a4-compact .a4-logo span{font-size:56px}
-    .a4-head.a4-compact .a4-title{font-size:72px}
-    .a4-head.a4-compact .a4-pill{font-size:28px;margin-top:8px;padding:5px 34px 3px}
-    .a4-grid{flex:1;min-height:0;display:flex;align-items:center;padding:22px 0 8px}
-    .a4-cards{width:100%;display:grid;grid-template-columns:1fr 1fr;column-gap:22px;row-gap:12px}
-    .a4-card{box-sizing:border-box;padding:3px;border-radius:16px;background:linear-gradient(180deg,#F6D77A,#B98A1E);box-shadow:0 6px 16px rgba(0,0,0,.35)}
-    .a4-in{display:flex;height:100%;border-radius:13px;overflow:hidden;background:#C99A27}
-    .a4-team{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;overflow:hidden}
-    .a4-left{clip-path:polygon(0 0,100% 0,calc(100% - 24px) 100%,0 100%);padding-right:22px}
-    .a4-right{margin-left:-24px;clip-path:polygon(24px 0,100% 0,100% 100%,0 100%);padding-left:22px}
-    .a4-crest{display:flex;align-items:center;justify-content:center}
-    .a4-crest img{max-width:100%;max-height:100%;object-fit:contain}
-    .a4-code{font:900 34px 'Barlow Condensed',sans-serif;color:#fff;letter-spacing:.06em}
-    .a4-tname{max-width:94%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#fff;text-align:center;line-height:1.1}
-    .a4-mid{flex:1.3 1 0;margin-left:-24px;min-width:0;display:flex;flex-direction:column;background:#F6F1E4;color:#0B1B3A;clip-path:polygon(29px 0,calc(100% - 5px) 0,calc(100% - 29px) 100%,5px 100%)}
-    .a4-tab{flex:none;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#14336B,#0A1B3D);color:#F6D77A;font-family:'Barlow Condensed',sans-serif;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-    .a4-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 34px}
-    .a4-date{font-family:'Barlow Condensed',sans-serif;font-weight:900;letter-spacing:.03em;text-transform:uppercase;line-height:1;white-space:nowrap}
-    .a4-sep{width:72%;height:2px;background:rgba(11,27,58,.22);margin:6px 0}
-    .a4-time{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;line-height:1.1}
-    .a4-foot{flex:none;display:flex;justify-content:space-between;gap:20px;padding-top:6px;font:600 15px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9FB3DA}
+    .a4-logo{width:170px;height:170px;flex:none;border-radius:50%;border:5px solid #F6D77A;background:#0B1A2E;overflow:hidden;display:flex;justify-content:center;align-items:center}
+    .a4-logo img{width:100%;height:100%;object-fit:cover}
+    .a4-logo span{font:900 70px 'Barlow Condensed',sans-serif;color:#F6D77A}
+    .a4-title{max-width:920px;font:900 68px/1.05 'Barlow Condensed',sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#fff}
+    .a4-pill{margin-top:12px;padding:4px 34px;border-radius:999px;background:linear-gradient(180deg,#FBE7A1,#E0AE33);color:#0B1B3A;font:800 32px/1.3 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+    .a4-tag{margin-top:10px;font:600 17px Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#C9D6F2}
+    .a4-compact .a4-logo{width:96px;height:96px}
+    .a4-compact .a4-logo span{font-size:40px}
+    .a4-compact .a4-pill{font-size:22px;margin-top:6px}
+    .a4-weeks{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:safe center;gap:16px;padding:14px 0;overflow:hidden}
+    .a4-week{flex:none}
+    .a4-whead{display:flex;align-items:center;gap:18px;margin-bottom:9px}
+    .a4-whead b{flex:none;padding:3px 26px;border-radius:8px;background:linear-gradient(180deg,#FBE7A1,#E0AE33);color:#0B1B3A;font:900 30px/1.3 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap}
+    .a4-whead i{flex:1;height:2px;background:linear-gradient(90deg,#E0AE33,rgba(224,174,51,.15))}
+    .a4-whead span{flex:none;font:700 24px/1.3 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.1em;color:#F6D77A;white-space:nowrap}
+    .a4-matches{display:grid;grid-template-columns:1fr;gap:9px}
+    .a4-two .a4-matches{grid-template-columns:1fr 1fr;column-gap:12px}
+    .a4-match{min-width:0;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06)}
+    .a4-meta{display:flex;justify-content:space-between;gap:10px;padding:4px 14px;background:rgba(255,255,255,.07);font:600 13px/1.5 Manrope,sans-serif;color:#C9D6F2;text-transform:uppercase;letter-spacing:.08em}
+    .a4-meta b{flex:none;min-width:80px;color:#F6D77A;font-weight:800;white-space:nowrap}
+    .a4-meta b:last-child{text-align:right}
+    .a4-meta span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .a4-line{display:grid;grid-template-columns:minmax(0,1fr) 128px minmax(0,1fr);align-items:stretch}
+    .a4-side{display:flex;align-items:center;gap:16px;min-width:0;padding:8px 14px}
+    .a4-home{justify-content:flex-end;text-align:right;background:linear-gradient(90deg,color-mix(in srgb,var(--c) 55%,transparent),transparent)}
+    .a4-away{justify-content:flex-start;background:linear-gradient(270deg,color-mix(in srgb,var(--c) 55%,transparent),transparent)}
+    .a4-tname{min-width:0;font:800 30px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.03em;overflow-wrap:break-word}
+    .a4-crest{width:68px;height:68px;flex:none;border-radius:50%;border:3px solid var(--c);overflow:hidden;background:#0B1224;color:#fff;display:flex;align-items:center;justify-content:center;font:800 20px Manrope,sans-serif}
+    .a4-crest img{width:100%;height:100%;object-fit:cover}
+    .a4-when{display:flex;flex-direction:column;align-items:center;justify-content:center}
+    .a4-when b{font:900 28px/1.15 'Barlow Condensed',sans-serif;color:#fff;white-space:nowrap}
+    .a4-when span{font:800 13px/1.3 Manrope,sans-serif;letter-spacing:.2em;color:#F6D77A}
+    .a4-two .a4-meta{padding:3px 10px;font-size:11px}
+    .a4-two .a4-meta b{min-width:56px}
+    .a4-two .a4-line{grid-template-columns:minmax(0,1fr) 80px minmax(0,1fr)}
+    .a4-two .a4-side{gap:8px;padding:7px 8px}
+    .a4-two .a4-crest{width:48px;height:48px;font-size:14px}
+    .a4-two .a4-tname{font-size:20px}
+    .a4-two .a4-when b{font-size:20px}
+    .a4-tall .a4-side{flex-direction:column;justify-content:center;text-align:center;gap:8px;padding:14px 8px}
+    .a4-tall .a4-home{flex-direction:column-reverse}
+    .a4-tall .a4-crest{width:96px;height:96px;font-size:26px}
+    .a4-tall .a4-tname{font-size:25px}
+    .a4-tall .a4-when b{font-size:23px}
+    .a4-tall .a4-line{grid-template-columns:minmax(0,1fr) 92px minmax(0,1fr)}
+    .a4-tall .a4-meta{padding:6px 12px}
+    .a4-foot{flex:none;display:flex;justify-content:space-between;gap:20px;font:600 15px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9FB3DA}
     .a4-foot b{color:#F6D77A}
     .a4-sheet.a4-light{background:#F7F3E6;color:#14213D}
-    .a4-sheet.a4-light::after{border-color:rgba(154,116,24,.55)}
-    .a4-sheet.a4-light .a4-title{color:#14213D;text-shadow:0 4px 0 rgba(201,154,39,.65)}
-    .a4-sheet.a4-light .a4-tag,.a4-sheet.a4-light .a4-foot{color:#6B7268}
-    .a4-sheet.a4-light .a4-foot b{color:#7A5F1E}
-    .a4-sheet.a4-light .a4-mid{background:#FFFFFF}
-    /* Export safety: round card text stays on one line */
-    .rc-rname,.rc-rdate,.rc-mno,.rc-time,.rc-pool,.rc-pitch,.rc-eyebrow,.rc-foot span{white-space:nowrap}
-    .rc-rname{flex:none}
-    .rc-venue{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .rc-mno,.rc-time{flex:none}
-    .rc-meta{flex-wrap:nowrap}
+    .a4-light .a4-title{color:#14213D}
+    .a4-light .a4-tag,.a4-light .a4-foot,.a4-light .a4-meta{color:#5F675D}
+    .a4-light .a4-whead span,.a4-light .a4-foot b,.a4-light .a4-meta b,.a4-light .a4-when span{color:#7A5F1E}
+    .a4-light .a4-match{background:#fff;border-color:#DCD2B8}
+    .a4-light .a4-meta{background:#F1ECDD}
+    .a4-light .a4-when b{color:#14213D}
+    .a4-light .a4-home{background:linear-gradient(90deg,color-mix(in srgb,var(--c) 22%,transparent),transparent)}
+    .a4-light .a4-away{background:linear-gradient(270deg,color-mix(in srgb,var(--c) 22%,transparent),transparent)}
     .th-badge,.th-badge small,.th-badge b{white-space:nowrap}
     .th .th-badge,.th-arena .th-badge,.th-neon .th-badge{align-items:center!important;gap:12px!important}
+    /* ---------- Week cards on the Fixtures tab ---------- */
+    .wk-card{border-radius:20px;overflow:hidden;border:1px solid rgba(232,185,60,.28);background:linear-gradient(180deg,#0F1C36,#0A1326);box-shadow:0 24px 48px -30px rgba(0,0,0,.9)}
+    .wk-card.wk-over{box-shadow:0 0 0 3px rgba(232,185,60,.55)}
+    .wk-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 18px;background:radial-gradient(420px 160px at 0% 0%,rgba(232,185,60,.22),transparent 70%),rgba(255,255,255,.03);border-bottom:1px solid rgba(232,185,60,.22)}
+    .wk-badge{flex:none;width:70px;height:70px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(180deg,#FBE7A1,#E0AE33);color:#14100A;box-shadow:0 4px 0 #8A6314}
+    .wk-badge small{font:800 10px/1 Manrope,sans-serif;letter-spacing:.22em}
+    .wk-badge b{font:900 40px/1 'Barlow Condensed',sans-serif}
+    .wk-title{flex:1;min-width:200px}
+    .wk-date{font:800 24px/1.15 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#fff}
+    .wk-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+    .wk-chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;border:1px solid rgba(148,178,255,.2);font:700 11px Manrope,sans-serif;color:#C9D4E4}
+    .wk-chip i{width:7px;height:7px;border-radius:50%}
+    .wk-actions,.mc-btns{display:flex;gap:6px;flex-wrap:wrap}
+    .wk-btn{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:9px;border:1px solid rgba(148,178,255,.2);background:rgba(148,163,184,.1);color:#E2E8F0;font:700 11px Manrope,sans-serif;cursor:pointer}
+    .wk-btn:hover{border-color:#E8B93C}
+    .wk-btn:disabled{opacity:.3;cursor:not-allowed}
+    .wk-btn i{color:#F5D67B}
+    .wk-icon{padding:6px 8px}
+    .wk-gold{background:linear-gradient(180deg,#F7DC8B,#E0AE33);border-color:#8A6A1C;color:#14100A}
+    .wk-gold i{color:#14100A}
+    .wk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:14px;padding:16px}
+    .mc{display:flex;flex-direction:column;gap:10px;min-width:0;padding:12px;border-radius:16px;border:1px solid rgba(148,178,255,.14);background:#080F1E;cursor:grab}
+    .mc-sel{border-color:#E8B93C;box-shadow:0 0 0 2px rgba(232,185,60,.2)}
+    .mc-top{display:flex;align-items:center;gap:8px;font:700 11px Manrope,sans-serif;color:#8FA3C7}
+    .mc-no{color:#F5D67B;text-transform:uppercase;letter-spacing:.08em}
+    .mc-pool{padding:2px 8px;border-radius:999px;border:1px solid var(--p);background:color-mix(in srgb,var(--p) 18%,transparent);color:#fff;font-size:10px}
+    .mc-time{margin-left:auto;padding:3px 9px;border-radius:8px;background:rgba(148,163,184,.14);color:#fff;font-size:12px;white-space:nowrap}
+    .mc-teams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch;gap:8px;flex:1}
+    .mc-team{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;min-width:0;padding:12px 8px;border-radius:14px;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);background:linear-gradient(180deg,color-mix(in srgb,var(--c) 26%,transparent),color-mix(in srgb,var(--c) 5%,transparent));cursor:grab;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+    .mc-team:hover{border-color:var(--c)}
+    .mc-team.picked{outline:3px solid #F5D67B;outline-offset:1px}
+    .mc-team.target{border-style:dashed;border-color:#F5D67B}
+    .mc-team.over{outline:3px dashed #5ED152;outline-offset:1px}
+    .mc-crest{width:58px;height:58px;flex:none;border-radius:50%;border:2px solid var(--c);overflow:hidden;background:#0B1224;display:flex;align-items:center;justify-content:center;font:800 16px Manrope,sans-serif;color:#fff}
+    .mc-crest img{width:100%;height:100%;object-fit:cover}
+    .mc-name{font:700 16px/1.15 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.03em;text-align:center;color:#fff;overflow-wrap:anywhere}
+    .mc-vs{align-self:center;font:900 italic 20px 'Barlow Condensed',sans-serif;color:#F5D67B}
+    .mc-warn{font:700 11px Manrope,sans-serif;color:#FCA5A5}
+    .mc-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:10px;border-top:1px solid rgba(148,178,255,.12);font:600 11px Manrope,sans-serif;color:#8FA3C7}
+    .mc-venue{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .swap-bar{padding:10px 14px;border-radius:14px;border:1px dashed rgba(232,185,60,.45);background:rgba(232,185,60,.07);font:500 12.5px Manrope,sans-serif;color:var(--ivory)}
+    .swap-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .swap-actions{display:flex;gap:6px}
+    .swap-btn{padding:6px 12px;border-radius:9px;border:1px solid rgba(232,185,60,.5);font-weight:700;font-size:11px}
+    .swap-btn:disabled{opacity:.35;cursor:not-allowed}
+    .pair-note{display:flex;gap:8px;margin-top:8px;padding-top:8px;border-top:1px solid rgba(232,185,60,.25);color:#FCA5A5}
+    html.light .wk-card{background:#fff;border-color:#DCD2B8}
+    html.light .wk-head{background:#FBF7EA;border-color:#DCD2B8}
+    html.light .wk-date,html.light .mc-name{color:#14120C}
+    html.light .wk-chip,html.light .wk-btn:not(.wk-gold){color:#2E3431;border-color:#DCD2B8}
+    html.light .wk-btn:not(.wk-gold) i,html.light .mc-no,html.light .mc-vs{color:#6E5518}
+    html.light .mc{background:#FFFDF6;border-color:#DCD2B8}
+    html.light .mc-sel{border-color:#9A7A2E}
+    html.light .mc-pool,html.light .mc-time{color:#14120C}
+    html.light .mc-top,html.light .mc-foot{color:#4C534E}
+    html.light .mc-warn,html.light .pair-note{color:#8E1B1B}
+    /* ---------- Calendar picker ---------- */
+    .dp-trigger{display:flex;align-items:center;gap:12px;width:100%;padding:8px 12px;border-radius:12px;border:1px solid rgba(148,178,255,.22);background:#080D1A;color:#fff;text-align:left;font:700 14px Manrope,sans-serif;cursor:pointer}
+    .dp-trigger:hover,.dp-trigger[aria-expanded="true"]{border-color:#E8B93C}
+    .dp-ico{width:30px;height:30px;flex:none;border-radius:9px;display:grid;place-items:center;font-size:17px;background:linear-gradient(180deg,#F7DC8B,#E0AE33);color:#14100A}
+    .dp-trigger span.dp-text{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .dp-pop{position:absolute;z-index:60;width:308px;padding:12px;border-radius:18px;border:1px solid rgba(232,185,60,.45);background:#0C1628;box-shadow:0 30px 60px -20px rgba(0,0,0,.85);font-family:Manrope,sans-serif;color:#fff}
+    .dp-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+    .dp-head b{font:800 20px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em}
+    .dp-nav{width:32px;height:32px;border-radius:9px;border:1px solid rgba(148,178,255,.2);display:grid;place-items:center}
+    .dp-nav:hover{border-color:#E8B93C}
+    .dp-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
+    .dp-dow{font:800 10px Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8FA3C7;padding:4px 0}
+    .dp-day{position:relative;height:36px;border-radius:10px;font:700 12.5px Manrope,sans-serif}
+    .dp-day:hover{background:rgba(148,163,184,.18)}
+    .dp-day.match{background:rgba(63,174,53,.18);color:#A7F3A0}
+    .dp-day.skip{background:rgba(239,68,68,.2);color:#FCA5A5;text-decoration:line-through}
+    .dp-day.today{box-shadow:inset 0 0 0 1px #8FA3C7}
+    .dp-day.sel{background:linear-gradient(180deg,#F7DC8B,#E0AE33);color:#14100A}
+    .dp-legend{display:flex;gap:12px;justify-content:space-between;margin-top:10px;font:600 10.5px Manrope,sans-serif;color:#8FA3C7}
+    .dp-legend i{display:inline-block;width:8px;height:8px;border-radius:3px;margin-right:4px}
+    html.light .dp-trigger,html.light .dp-pop{background:#fff;color:#14120C;border-color:#DCD2B8}
+    html.light .dp-nav{border-color:#DCD2B8}
+    html.light .dp-day.match{color:#1F6B19}
+    html.light .dp-day.skip{color:#8E1B1B}
+    html.light .dp-day.sel{color:#14100A}
   </style>
 </head>
 
@@ -912,7 +1015,7 @@
                 <button type="button" class="preset-chip" onclick="setDayPreset('fri')">Fri only</button>
               </div>
               <div id="dayToggleRow" class="grid grid-cols-7 gap-1.5"></div>
-              <p class="text-[11px] text-slate-400 leading-relaxed">Rounds run on these days in order, then cycle to the next week. Use Skip Dates below for breaks.</p>
+              <p class="text-[11px] text-slate-400 leading-relaxed">Each match day in this list is numbered as its own week. They run in order, then cycle to the next week. Use Skip Dates below for breaks.</p>
             </div>
           </div>
 
@@ -1082,6 +1185,17 @@
         </div>
       </div>
 
+      <div id="swapBar" class="swap-bar hidden">
+        <div class="swap-row">
+          <span id="swapHint"></span>
+          <span class="swap-actions">
+            <button type="button" id="swapCancelBtn" onclick="cancelTeamPick()" class="swap-btn hidden">Cancel</button>
+            <button type="button" id="swapUndoBtn" onclick="undoTeamSwap()" class="swap-btn" disabled><i class="ph-bold ph-arrow-counter-clockwise"></i> Undo swap</button>
+          </span>
+        </div>
+        <div id="pairingNotice" class="pair-note hidden"></div>
+      </div>
+
       <!-- Fixtures Cards Container -->
       <div id="fixturesListContainer" class="space-y-4">
         <!-- Injected via JS -->
@@ -1108,7 +1222,7 @@
                 <span class="text-xs text-slate-400">Type:</span>
                 <select id="posterTypeSelect" onchange="switchPosterMode(this.value)" class="bg-transparent text-xs text-white font-semibold focus:outline-none">
                   <option value="match">Matchday Clash (1 Match)</option>
-                  <option value="schedule">Round Fixture Sheet</option>
+                  <option value="schedule">Week Fixture Sheet</option>
                 </select>
               </div>
 
@@ -1135,10 +1249,10 @@
                 <i class="ph-bold ph-file-zip text-sm"></i> All Thumbs (ZIP)
               </button>
               <button type="button" onclick="downloadThisRound()" id="downloadThisRoundBtn" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-black font-extrabold text-xs uppercase tracking-wider flex items-center gap-2 transition cursor-pointer">
-                <i class="ph-bold ph-device-mobile text-sm"></i> Round Card
+                <i class="ph-bold ph-device-mobile text-sm"></i> Week Card
               </button>
               <button type="button" onclick="downloadAllRounds()" id="downloadAllRoundsBtn" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-black font-extrabold text-xs uppercase tracking-wider flex items-center gap-2 transition cursor-pointer">
-                <i class="ph-bold ph-file-zip text-sm"></i> All Rounds (ZIP)
+                <i class="ph-bold ph-file-zip text-sm"></i> All Weeks (ZIP)
               </button>
               <button type="button" onclick="downloadWhatsAppCard()" id="downloadWhatsAppBtn" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-black font-extrabold text-xs uppercase tracking-wider shadow-lg shadow-emerald-500/20 flex items-center gap-2 transition cursor-pointer">
                 <i class="ph-bold ph-whatsapp-logo text-sm"></i> WhatsApp Card
@@ -1189,7 +1303,7 @@
               <div class="poster-rule"><i></i><b></b><i></i></div>
               <div class="flex items-center justify-center gap-3">
                 <span id="posterFormatBadge" class="bg-amber-500 text-black font-display text-sm px-3 py-1 rounded shadow uppercase">OFFICIAL MATCHDAY</span>
-                <p id="posterRoundNumber" class="text-[10px] text-slate-400 uppercase tracking-widest font-mono">ROUND 1 • SATURDAY CLASH</p>
+                <p id="posterRoundNumber" class="text-[10px] text-slate-400 uppercase tracking-widest font-mono">WEEK 1 • SATURDAY CLASH</p>
               </div>
             </div>
 
@@ -1939,7 +2053,7 @@
       const el = document.getElementById('cfgEstimate');
       if (!el) return;
       const { matches, rounds } = expectedMatchCounts();
-      el.textContent = matches ? `${matches} matches · ${rounds} rounds` : 'Add teams to size the draw';
+      el.textContent = matches ? `${matches} matches · ${rounds} weeks` : 'Add teams to size the draw';
       el.title = `${matchDaysLabel()} · ${matchScopeLabel()}`;
       const sel = document.getElementById('cfgPoolCount');
       if (sel) sel.value = String(Math.min(6, Math.max(2, RPL_STATE.tournament.poolCount || 2)));
@@ -2114,6 +2228,7 @@
       });
 
       RPL_STATE.fixtures = roundsList;
+      swapHistory.length = 0; pickedTeam = null;
       RPL_STATE.scheduleSig = scheduleSignature();
       RPL_STATE.fixturesEdited = false;
       if (roundsList.length && roundsList[0].matches.length) {
@@ -2131,7 +2246,7 @@
         console.warn('Schedule coverage mismatch:', issues);
         showToast(`Built ${matchCounter - 1} matches, but ${issues.length} team${issues.length === 1 ? '' : 's'} have the wrong match count. Check pools.`, 'error');
       } else {
-        showToast(`${window.__shuffle ? 'Shuffled schedule' : 'Generated schedule'}: ${matchCounter - 1} matches across ${roundsList.length} rounds · ${matchDaysLabel()}.`, 'success');
+        showToast(`${window.__shuffle ? 'Shuffled schedule' : 'Generated schedule'}: ${matchCounter - 1} matches across ${roundsList.length} weeks · ${matchDaysLabel()}.`, 'success');
       }
     }
 
@@ -2328,6 +2443,7 @@
           </div>
         `;
         setStale(false);
+        refreshSwapBar();
         return;
       }
 
@@ -2342,7 +2458,7 @@
         const btn = document.createElement('button');
         const isActive = RPL_STATE.activeFilter === String(r.roundNumber);
         btn.className = `px-3 py-1.5 rounded-lg font-bold whitespace-nowrap flex-none ${isActive ? 'bg-amber-500 text-black' : 'text-slate-400 hover:text-white'}`;
-        btn.textContent = `R${r.roundNumber}`;
+        btn.textContent = `Week ${r.roundNumber}`;
         btn.onclick = () => filterRounds(String(r.roundNumber));
         filterContainer.appendChild(btn);
       });
@@ -2351,97 +2467,80 @@
         ? RPL_STATE.fixtures
         : RPL_STATE.fixtures.filter(r => String(r.roundNumber) === RPL_STATE.activeFilter);
 
+      const repeats = repeatMap();
       displayRounds.forEach(roundObj => {
         const roundCard = document.createElement('div');
-        roundCard.className = "bg-[#0B101C] border border-slate-800/90 rounded-2xl p-4 md:p-6 shadow-xl space-y-4";
+        roundCard.className = 'wk-card';
         const groupedNow = RPL_STATE.tournament.structure === 'groups';
         const rIdx = RPL_STATE.fixtures.indexOf(roundObj), rLast = RPL_STATE.fixtures.length - 1;
-        const arrow = (dir, icon, off, tip) => `<button type="button" ${off ? 'disabled' : `onclick="moveRound(${rIdx},${dir})"`} title="${tip}" class="p-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 ${off ? 'opacity-30 cursor-not-allowed' : 'hover:bg-slate-700'}"><i class="ph-bold ${icon} text-xs"></i></button>`;
+        const arrow = (dir, icon, off, tip) => `<button type="button" ${off ? 'disabled' : `onclick="moveRound(${rIdx},${dir})"`} title="${tip}" class="wk-btn wk-icon"><i class="ph-bold ${icon}"></i></button>`;
         const breakdown = groupedNow
-          ? poolKeys().map(k => [k, roundObj.matches.filter(m => m.group === k).length]).filter(([, n]) => n).map(([k, n]) => `Pool ${k}: ${n}`).join(' · ')
+          ? poolKeys().map(k => [k, roundObj.matches.filter(m => m.group === k).length]).filter(([, n]) => n).map(([k, n]) => `<span class="wk-chip"><i style="background:${poolColor(k)}"></i>Pool ${k} · ${n}</span>`).join('')
           : '';
+        const d = new Date(roundObj.rawDate + 'T00:00:00');
+        const longDate = isNaN(d) ? esc(roundObj.date) : d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
         roundCard.innerHTML = `
-          <div class="flex items-center justify-between gap-3 border-b border-slate-800/70 pb-3 flex-wrap">
-            <div class="flex items-center gap-3 flex-wrap">
-              <span class="font-display text-lg text-amber-400 tracking-wider">ROUND ${roundObj.roundNumber}</span>
-              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 flex items-center gap-1.5">
-                <i class="ph ph-calendar text-amber-400"></i> ${roundObj.date}
-              </span>
+          <div class="wk-head">
+            <div class="wk-badge"><small>WEEK</small><b>${roundObj.roundNumber}</b></div>
+            <div class="wk-title">
+              <div class="wk-date">${longDate}</div>
+              <div class="wk-chips"><span class="wk-chip">${roundObj.matches.length} match${roundObj.matches.length === 1 ? '' : 'es'}</span>${breakdown}</div>
             </div>
-            <span class="flex items-center gap-3"><span class="text-xs text-slate-400">${roundObj.matches.length} match${roundObj.matches.length === 1 ? '' : 'es'}${breakdown ? ` · ${breakdown}` : ''}</span>
-              <button type="button" onclick="downloadRoundImage(${roundObj.roundNumber}, this)" title="Download this round as an image" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-[10px] font-bold border border-slate-700 flex items-center gap-1"><i class="ph-bold ph-download-simple text-amber-400"></i> Image</button>
-              <span class="flex items-center gap-1">${arrow(-1, 'ph-arrow-up', rIdx === 0, 'Move round up (swaps dates with the round above)')}${arrow(1, 'ph-arrow-down', rIdx === rLast, 'Move round down (swaps dates with the round below)')}</span>
-              <button type="button" onclick="openAddMatchModal('${roundObj.rawDate}')" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-[10px] font-bold border border-slate-700 flex items-center gap-1"><i class="ph-bold ph-plus text-amber-400"></i> Add match</button></span>
+            <div class="wk-actions">
+              <button type="button" onclick="downloadRoundImage(${roundObj.roundNumber}, this)" title="Download this week as an image" class="wk-btn"><i class="ph-bold ph-download-simple"></i> Image</button>
+              <button type="button" onclick="openAddMatchModal('${roundObj.rawDate}')" class="wk-btn"><i class="ph-bold ph-plus"></i> Add match</button>
+              ${arrow(-1, 'ph-arrow-up', rIdx === 0, 'Move week up (swaps dates with the week above)')}${arrow(1, 'ph-arrow-down', rIdx === rLast, 'Move week down (swaps dates with the week below)')}
+            </div>
           </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 matchGrid"></div>
+          <div class="wk-grid matchGrid"></div>
         `;
 
         const matchGrid = roundCard.querySelector('.matchGrid');
-        roundCard.addEventListener('dragover', e => { e.preventDefault(); roundCard.classList.add('ring-2', 'ring-amber-500/50'); });
-        roundCard.addEventListener('dragleave', e => { if (!roundCard.contains(e.relatedTarget)) roundCard.classList.remove('ring-2', 'ring-amber-500/50'); });
+        roundCard.addEventListener('dragover', e => { if (e.dataTransfer.types.includes(TEAM_DRAG)) return; e.preventDefault(); roundCard.classList.add('wk-over'); });
+        roundCard.addEventListener('dragleave', e => { if (!roundCard.contains(e.relatedTarget)) roundCard.classList.remove('wk-over'); });
         roundCard.addEventListener('drop', e => {
-          e.preventDefault(); roundCard.classList.remove('ring-2', 'ring-amber-500/50');
+          e.preventDefault(); roundCard.classList.remove('wk-over');
           moveMatchToDate(e.dataTransfer.getData('text/plain'), roundObj.rawDate);
         });
 
         roundObj.matches.forEach(m => {
           const mCard = document.createElement('div');
-          const isSelected = RPL_STATE.posterMatchId === m.id;
-
-          mCard.className = `bg-[#080D1A] border ${isSelected ? 'border-amber-500 ring-2 ring-amber-500/20' : 'border-slate-800 hover:border-slate-700'} rounded-xl p-3.5 flex flex-col justify-between gap-3 transition hover:shadow-lg`;
-
+          mCard.className = 'mc' + (RPL_STATE.posterMatchId === m.id ? ' mc-sel' : '');
           mCard.draggable = true;
-          mCard.classList.add('cursor-grab');
           mCard.addEventListener('dragstart', e => { e.dataTransfer.setData('text/plain', m.id); e.dataTransfer.effectAllowed = 'move'; setTimeout(() => mCard.classList.add('opacity-40'), 0); });
           mCard.addEventListener('dragend', () => mCard.classList.remove('opacity-40'));
           const clash = teamClash(m);
+          const rpt = repeats.get(m.id);
+          const tile = (t, side) => `
+            <button type="button" draggable="true" class="mc-team" data-match="${esc(m.id)}" data-side="${side}" style="--c:${esc(t.color)}" title="Drag onto another team, or tap two teams, to swap">
+              <span class="mc-crest">${t.logo ? `<img src="${esc(t.logo)}" alt="" draggable="false">` : esc(t.code)}</span>
+              <span class="mc-name">${esc(t.name)}</span>
+            </button>`;
 
           mCard.innerHTML = `
-            <div class="flex items-center justify-between text-[11px] text-slate-400 pb-2 border-b border-slate-800/50">
-              <span class="font-mono font-bold text-amber-400"><i class="ph-bold ph-dots-six-vertical text-slate-500"></i>MATCH #${m.matchNumber} ${m.group ? `• POOL ${m.group}` : ''}${clash ? ` <i class="ph-fill ph-warning text-red-400" title="${esc(clash)} plays twice on this date"></i>` : ''}</span>
-              <span class="flex items-center gap-1"><i class="ph ph-clock text-slate-400"></i> ${fmtTime(m.time)}</span>
+            <div class="mc-top">
+              <span class="mc-no"><i class="ph-bold ph-dots-six-vertical"></i>Match ${m.matchNumber}</span>
+              ${m.group ? `<span class="mc-pool" style="--p:${poolColor(m.group)}">Pool ${esc(m.group)}</span>` : (groupedNow ? '<span class="mc-pool" style="--p:#94A3B8">Cross-pool</span>' : '')}
+              <span class="mc-time"><i class="ph-bold ph-clock"></i> ${esc(fmtTime(m.time))}</span>
             </div>
-
-            <div class="flex items-center justify-between gap-2 py-1">
-              <div class="flex items-center gap-2 min-w-0 flex-1">
-                <div class="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-xs flex-shrink-0" style="background:${m.homeTeam.color}22; border:1px solid ${m.homeTeam.color}55;">
-                  ${m.homeTeam.logo ? `<img src="${m.homeTeam.logo}" class="w-full h-full object-cover rounded-lg">` : `<span style="color:${m.homeTeam.color}">${m.homeTeam.code}</span>`}
-                </div>
-                <div class="min-w-0">
-                  <span class="text-xs font-bold text-white block truncate">${m.homeTeam.name}</span>
-                </div>
-              </div>
-
-              <span class="font-display text-sm text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/20">VS</span>
-
-              <div class="flex items-center justify-end gap-2 min-w-0 flex-1 text-right">
-                <div class="min-w-0">
-                  <span class="text-xs font-bold text-white block truncate">${m.awayTeam.name}</span>
-                </div>
-                <div class="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-xs flex-shrink-0" style="background:${m.awayTeam.color}22; border:1px solid ${m.awayTeam.color}55;">
-                  ${m.awayTeam.logo ? `<img src="${m.awayTeam.logo}" class="w-full h-full object-cover rounded-lg">` : `<span style="color:${m.awayTeam.color}">${m.awayTeam.code}</span>`}
-                </div>
-              </div>
-            </div>
-
-            <div class="flex items-center justify-between pt-2 border-t border-slate-800/50 text-[11px] text-slate-400">
-              <span class="truncate flex items-center gap-1">
-                <i class="ph-fill ph-map-pin text-slate-500"></i> ${esc(venueLabel(m))}${m.pitchLocked ? ' <i class="ph-fill ph-lock-simple text-amber-400" title="Pitch set manually; Randomize will keep it"></i>' : ''}
+            <div class="mc-teams">${tile(m.homeTeam, 'homeTeam')}<span class="mc-vs">VS</span>${tile(m.awayTeam, 'awayTeam')}</div>
+            ${clash ? `<div class="mc-warn"><i class="ph-fill ph-warning"></i> ${esc(clash)} plays twice on this date</div>` : ''}
+            ${rpt ? `<div class="mc-warn"><i class="ph-fill ph-repeat"></i> Same pairing also in ${esc(rpt)}</div>` : ''}
+            <div class="mc-foot">
+              <span class="mc-venue"><i class="ph-fill ph-map-pin"></i> ${esc(venueLabel(m))}${m.pitchLocked ? ' <i class="ph-fill ph-lock-simple" title="Pitch set manually; Randomize will keep it"></i>' : ''}</span>
+              <span class="mc-btns">
+                <button type="button" onclick="openMatchEditModal('${m.id}')" class="wk-btn"><i class="ph-bold ph-pencil-simple"></i> Edit</button>
+                <button type="button" onclick="sendToStudio('${m.id}')" class="wk-btn wk-gold"><i class="ph-bold ph-image"></i> Card</button>
               </span>
-              <span class="flex items-center gap-1.5 flex-none ml-2">
-                <button type="button" onclick="openMatchEditModal('${m.id}')" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-[10px] font-bold border border-slate-700 transition flex items-center gap-1"><i class="ph-bold ph-pencil-simple"></i> Edit</button>
-                <button type="button" onclick="sendToStudio('${m.id}')" class="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-black text-[10px] font-bold transition flex items-center gap-1"><i class="ph-bold ph-image"></i> Card</button>
-              </span>
-            </div>
-          `;
-
+            </div>`;
+          mCard.querySelectorAll('.mc-team').forEach(wireTeamTile);
           matchGrid.appendChild(mCard);
         });
 
         container.appendChild(roundCard);
       });
 
+      refreshSwapBar();
       setStale(scheduleIsStale());
     }
 
@@ -2452,6 +2551,115 @@
       if (typeSel) typeSel.value = 'match';
       renderFixtures();
       switchTab('studioTab');
+    }
+
+    /* ---------- Manual team swapping inside a week ---------- */
+    const TEAM_DRAG = 'application/x-sc-team';
+    let pickedTeam = null, dragTeam = null;
+    const swapHistory = [];
+
+    function wireTeamTile(el) {
+      const ref = { id: el.dataset.match, side: el.dataset.side };
+      if (pickedTeam && pickedTeam.id === ref.id && pickedTeam.side === ref.side) el.classList.add('picked');
+      else if (pickedTeam && roundOf(pickedTeam.id) === roundOf(ref.id)) el.classList.add('target');
+      el.addEventListener('click', e => {
+        e.stopPropagation();
+        if (!pickedTeam || roundOf(pickedTeam.id) !== roundOf(ref.id)) { pickedTeam = ref; renderFixtures(); return; }
+        if (pickedTeam.id === ref.id && pickedTeam.side === ref.side) { cancelTeamPick(); return; }
+        swapTeams(pickedTeam, ref);
+      });
+      el.addEventListener('dragstart', e => {
+        e.stopPropagation();
+        dragTeam = ref;
+        e.dataTransfer.setData(TEAM_DRAG, ref.id);
+        e.dataTransfer.effectAllowed = 'move';
+        el.classList.add('picked');
+      });
+      el.addEventListener('dragend', e => { e.stopPropagation(); dragTeam = null; el.classList.remove('picked'); });
+      const allowed = () => dragTeam && roundOf(dragTeam.id) === roundOf(ref.id) && !(dragTeam.id === ref.id && dragTeam.side === ref.side);
+      el.addEventListener('dragover', e => {
+        if (!e.dataTransfer.types.includes(TEAM_DRAG)) return;
+        e.stopPropagation();
+        if (allowed()) { e.preventDefault(); el.classList.add('over'); }
+      });
+      el.addEventListener('dragleave', e => { if (!el.contains(e.relatedTarget)) el.classList.remove('over'); });
+      el.addEventListener('drop', e => {
+        if (!e.dataTransfer.types.includes(TEAM_DRAG)) return;
+        e.preventDefault(); e.stopPropagation();
+        if (allowed()) swapTeams(dragTeam, ref);
+        dragTeam = null;
+      });
+    }
+
+    function roundOf(matchId) { const m = findMatch(matchId); return m ? m.round : null; }
+    function cancelTeamPick() { pickedTeam = null; renderFixtures(); }
+    function setPool(m) {
+      m.group = RPL_STATE.tournament.structure === 'groups' && m.homeTeam.group === m.awayTeam.group ? m.homeTeam.group : null;
+    }
+
+    function swapTeams(a, b) {
+      const m1 = findMatch(a.id), m2 = findMatch(b.id);
+      pickedTeam = null; dragTeam = null;
+      if (!m1 || !m2 || m1.round !== m2.round) { renderFixtures(); return; }
+      const snap = [m1, m2].map(m => ({ id: m.id, homeTeam: m.homeTeam, awayTeam: m.awayTeam, group: m.group }));
+      const t1 = m1[a.side], t2 = m2[b.side];
+      m1[a.side] = t2; m2[b.side] = t1;
+      if (m1 !== m2) { setPool(m1); setPool(m2); }
+      swapHistory.push(snap);
+      RPL_STATE.fixturesEdited = true;
+      renderFixtures(); renderRoster(); renderPoster();
+      showToast(m1 === m2 ? 'Home and away swapped.' : `Swapped ${t1.name} and ${t2.name} in Week ${m1.round}.`, 'success');
+    }
+
+    function undoTeamSwap() {
+      const snap = swapHistory.pop();
+      if (!snap) return;
+      pickedTeam = null;
+      snap.forEach(x => { const m = findMatch(x.id); if (m) { m.homeTeam = x.homeTeam; m.awayTeam = x.awayTeam; m.group = x.group; } });
+      renderFixtures(); renderRoster(); renderPoster();
+      showToast('Swap undone.', 'info');
+    }
+
+    const pairKey = (a, b) => [a, b].sort().join('|');
+
+    /* matchId -> "Week 3" for pairings that now meet more often than the format allows */
+    function repeatMap() {
+      const seen = {}, out = new Map();
+      RPL_STATE.fixtures.forEach(r => r.matches.forEach(m => (seen[pairKey(m.homeTeam.id, m.awayTeam.id)] ||= []).push(m)));
+      const legs = RPL_STATE.tournament.doubleRoundRobin ? 2 : 1;
+      Object.values(seen).forEach(list => {
+        if (list.length <= legs) return;
+        list.forEach(m => out.set(m.id, list.filter(o => o !== m).map(o => 'Week ' + o.round).join(', ')));
+      });
+      return out;
+    }
+
+    function missingPairings() {
+      const T = RPL_STATE.tournament, ts = RPL_STATE.teams, scope = T.matchScope || 'pool';
+      const have = new Set(RPL_STATE.fixtures.flatMap(r => r.matches).map(m => pairKey(m.homeTeam.id, m.awayTeam.id)));
+      const out = [];
+      for (let i = 0; i < ts.length; i++) for (let j = i + 1; j < ts.length; j++) {
+        const a = ts[i], b = ts[j];
+        if (T.structure === 'groups' && scope !== 'both' && (scope === 'pool') !== (a.group === b.group)) continue;
+        if (!have.has(pairKey(a.id, b.id))) out.push(`${a.name} v ${b.name}`);
+      }
+      return out;
+    }
+
+    function refreshSwapBar() {
+      const bar = document.getElementById('swapBar');
+      if (!bar) return;
+      bar.classList.toggle('hidden', !RPL_STATE.fixtures.length);
+      if (!RPL_STATE.fixtures.length) { pickedTeam = null; swapHistory.length = 0; return; }
+      const m = pickedTeam && findMatch(pickedTeam.id);
+      document.getElementById('swapHint').innerHTML = m
+        ? `<i class="ph-fill ph-hand-tap"></i> <b>${esc(m[pickedTeam.side].name)}</b> selected. Tap another team in Week ${m.round} to swap them.`
+        : '<i class="ph-bold ph-arrows-left-right"></i> <b>Shuffle by hand:</b> drag a team onto another in the same week, or tap one and then the other.';
+      document.getElementById('swapCancelBtn').classList.toggle('hidden', !m);
+      document.getElementById('swapUndoBtn').disabled = !swapHistory.length;
+      const miss = missingPairings(), note = document.getElementById('pairingNotice');
+      note.classList.toggle('hidden', !miss.length);
+      note.innerHTML = miss.length ? `<i class="ph-fill ph-warning"></i> <span><b>${miss.length} pairing${miss.length === 1 ? '' : 's'} not scheduled:</b> ${miss.slice(0, 6).map(esc).join(' · ')}${miss.length > 6 ? ` and ${miss.length - 6} more` : ''}</span>` : '';
     }
 
     /* ---------- Per-match quick edit ---------- */
@@ -2488,7 +2696,7 @@
       RPL_STATE.fixturesEdited = true;
       renderFixtures(); renderPoster();
       const msg = `Randomized ${set} pitch${set === 1 ? '' : 'es'}${kept ? `, kept ${kept} set by hand` : ''}.`;
-      showToast(short ? `${msg} ${short} match${short === 1 ? '' : 'es'} left without a pitch: a pitch can't repeat in a round, so you need at least ${need} pitches.` : msg, short ? 'error' : 'success');
+      showToast(short ? `${msg} ${short} match${short === 1 ? '' : 'es'} left without a pitch: a pitch can't repeat in a week, so you need at least ${need} pitches.` : msg, short ? 'error' : 'success');
     }
 
     function clearAutoPitches() {
@@ -2562,14 +2770,14 @@
       a.matches.forEach(m => { m.rawDate = db; });
       b.matches.forEach(m => { m.rawDate = da; });
       if (RPL_STATE.activeFilter === na) RPL_STATE.activeFilter = nb; else if (RPL_STATE.activeFilter === nb) RPL_STATE.activeFilter = na;
-      finishFixtureEdit(`Round ${na} moved ${dir < 0 ? 'up' : 'down'}: it swapped dates with Round ${nb}.`);
+      finishFixtureEdit(`Week ${na} moved ${dir < 0 ? 'up' : 'down'}: it swapped dates with Week ${nb}.`);
     }
 
     function moveMatchToDate(id, rawDate) {
       const m = findMatch(id);
       if (!m || m.rawDate === rawDate) return;
       let note = '';
-      if (m.pitch && pitchTakenBy(rawDate, m.pitch, m)) { note = ` ${m.pitch} was already used in that round, so the pitch was cleared.`; m.pitch = ''; m.pitchLocked = false; }
+      if (m.pitch && pitchTakenBy(rawDate, m.pitch, m)) { note = ` ${m.pitch} was already used in that week, so the pitch was cleared.`; m.pitch = ''; m.pitchLocked = false; }
       placeMatchOnDate(m, rawDate);
       finishFixtureEdit('Match moved to ' + m.date + '.' + note, m);
     }
@@ -2655,7 +2863,7 @@
       let pv = normPitch(document.getElementById('matchEditPitch').value), pitchNote = '';
       const taken = pv ? pitchTakenBy(dateVal, pv, m) : null;
       if (taken) {
-        if (!m || pv !== (m.pitch || '')) { showToast(`${pv} is already used in this round (Match #${taken.matchNumber}). Pick another pitch.`, 'error'); return; }
+        if (!m || pv !== (m.pitch || '')) { showToast(`${pv} is already used in this week (Match #${taken.matchNumber}). Pick another pitch.`, 'error'); return; }
         pitchNote = ` ${pv} was already used on that date, so the pitch was cleared.`; pv = '';
       }
       const grouped = RPL_STATE.tournament.structure === 'groups';
@@ -2707,7 +2915,7 @@
             <div class="th-plate" style="box-shadow:0 0 0 6px ${esc(glow)}2e,0 0 40px ${esc(glow)}77">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : esc(t.code)}</div>
             <div class="th-name" style="font-size:${t.name.length > 18 ? 27 : t.name.length > 15 ? 31 : 36}px">${esc(t.name)}</div>
           </div>`;
-        const metaLeft = `${selectedMatch.group ? `POOL ${esc(selectedMatch.group)} · ` : ''}ROUND ${selectedMatch.round}`;
+        const metaLeft = `${selectedMatch.group ? `POOL ${esc(selectedMatch.group)} · ` : ''}WEEK ${selectedMatch.round}`;
         return `
           <div class="th th-${variant}" style="background:${bg}">
             <div class="th-beam th-beam-l"></div>
@@ -2764,12 +2972,12 @@
 
       if (RPL_STATE.posterMode === 'match') {
         const roundTitle = document.getElementById('posterRoundNumber');
-        if (roundTitle) roundTitle.textContent = `ROUND ${selectedMatch.round} • ${selectedMatch.date.toUpperCase()}`;
+        if (roundTitle) roundTitle.textContent = `WEEK ${selectedMatch.round} • ${selectedMatch.date.toUpperCase()}`;
         container.innerHTML = thumbHTML(selectedMatch);
       } else {
         const roundObj = RPL_STATE.fixtures.find(r => r.roundNumber === selectedMatch.round) || RPL_STATE.fixtures[0];
         const roundTitle = document.getElementById('posterRoundNumber');
-        if (roundTitle) roundTitle.textContent = `ROUND ${roundObj.roundNumber} FIXTURE CARD`;
+        if (roundTitle) roundTitle.textContent = `WEEK ${roundObj.roundNumber} FIXTURE CARD`;
         let listHtml = '';
         roundObj.matches.forEach(m => {
           listHtml += `
@@ -2943,40 +3151,49 @@
       const first = round.matches[0] || {};
       const hash = '#' + (T.name || 'League').replace(/[^A-Za-z0-9]+/g, '');
       const team = (t, side) => `
-        <div class="rc-team rc-${side}">
-          <span class="rc-crest" style="border-color:${esc(t.color)};color:${esc(t.color)}">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : esc(t.code)}</span>
+        <div class="rc-team rc-${side}" style="--c:${esc(t.color)}">
+          <span class="rc-crest">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : esc(t.code)}</span>
           <span class="rc-name">${esc(t.name)}</span>
         </div>`;
-      const rows = round.matches.map(m => `
+      const rows = round.matches.map(m => {
+        const [clock, ampm] = fmtTime(m.time).split(' ');
+        return `
         <div class="rc-match">
-          <div class="rc-meta">
-            <span class="rc-mno">M${m.matchNumber}</span>
-            <span class="rc-time">${esc(fmtTime(m.time))}</span>
-            <span class="rc-venue">${esc(m.venue)}</span>
-            ${m.pitch ? `<span class="rc-pitch">${esc(m.pitch)}</span>` : ''}
+          <div class="rc-strip">
+            <span class="rc-mno">Match ${m.matchNumber}</span>
             ${m.group ? `<span class="rc-pool">Pool ${esc(m.group)}</span>` : ''}
           </div>
-          <div class="rc-teams">${team(m.homeTeam, 'home')}<div class="rc-vs">VS</div>${team(m.awayTeam, 'away')}</div>
-        </div>`).join('');
+          <div class="rc-teams">
+            ${team(m.homeTeam, 'home')}
+            <div class="rc-mid"><span class="rc-time">${esc(clock || '')}</span><span class="rc-ampm">${esc(ampm || '')}</span><span class="rc-vs">VS</span></div>
+            ${team(m.awayTeam, 'away')}
+          </div>
+          <div class="rc-venue">${esc(venueLabel(m))}</div>
+        </div>`;
+      }).join('');
+      const d = new Date((first.rawDate || '') + 'T00:00:00');
+      const day = isNaN(d) ? '' : d.toLocaleDateString('en-GB', { weekday: 'long' });
+      const date = isNaN(d) ? (first.date || '') : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
       const div = document.createElement('div');
-      div.className = 'rc-sheet';
+      div.className = 'rc-sheet' + (round.matches.length > 6 ? ' rc-dense' : '');
       applyCardTheme(div);
       div.innerHTML = `
         <div class="rc-top">
           <div class="rc-logo">${T.logoBase64 ? `<img src="${esc(T.logoBase64)}" alt="">` : 'RPL'}</div>
-          <div class="rc-hd">
-            <div class="rc-eyebrow">Official Fixtures</div>
-            <div class="rc-title">${esc(T.name)}</div>
-            <div class="rc-tag">${esc(T.tag)}</div>
-          </div>
+          <div class="rc-title">${esc(T.name)}</div>
+          <div class="rc-tag">${esc(T.tag)}</div>
         </div>
-        <div class="rc-banner"><span class="rc-rname">Round ${round.roundNumber}</span><span class="rc-rdate">${esc(first.date || '')}</span></div>
+        <div class="rc-banner">
+          <div class="rc-rname">Week ${round.roundNumber}</div>
+          <div class="rc-rdate"><span>${esc(day)}</span><b>${esc(date)}</b></div>
+        </div>
         <div class="rc-list">${rows}</div>
-        <div class="rc-foot"><span><b>Round ${round.roundNumber}</b> of ${totalRounds}</span><span>${esc(hash)}</span></div>`;
+        <div class="rc-foot"><span><b>Week ${round.roundNumber}</b> of ${totalRounds}</span><span>${esc(T.sponsors ? 'Sponsors: ' + T.sponsors : hash)}</span></div>`;
       return div;
     }
 
     async function renderRoundCanvas(round, totalRounds) {
+      await loadCardFonts();
       const sheet = buildRoundCard(round, totalRounds);
       sheet.classList.add('rc-export');
       const host = document.createElement('div');
@@ -2994,7 +3211,7 @@
     }
 
     function roundFileName(round) {
-      return `${(RPL_STATE.tournament.name || 'League').replace(/[^\w\-]+/g, '_')}_Round_${String(round.roundNumber).padStart(2, '0')}`;
+      return `${(RPL_STATE.tournament.name || 'League').replace(/[^\w\-]+/g, '_')}_Week_${String(round.roundNumber).padStart(2, '0')}`;
     }
 
     async function downloadThisRound() {
@@ -3010,10 +3227,10 @@
         a.download = roundFileName(round) + '.png';
         a.href = canvas.toDataURL('image/png');
         a.click();
-        showToast(`Round ${round.roundNumber} card downloaded.`, 'success');
+        showToast(`Week ${round.roundNumber} card downloaded.`, 'success');
       } catch (err) {
         console.error(err);
-        showToast('Round card export failed. Try again.', 'error');
+        showToast('Week card export failed. Try again.', 'error');
       }
     }
 
@@ -3030,10 +3247,10 @@ async function downloadRoundImage(roundNumber, btn) {
         a.download = roundFileName(round) + '.png';
         a.href = canvas.toDataURL('image/png');
         a.click();
-        showToast(`Round ${round.roundNumber} image downloaded.`, 'success');
+        showToast(`Week ${round.roundNumber} image downloaded.`, 'success');
       } catch (err) {
         console.error(err);
-        showToast('Round image export failed. Try again.', 'error');
+        showToast('Week image export failed. Try again.', 'error');
       }
       if (btn) { btn.disabled = false; btn.innerHTML = old; }
     }
@@ -3058,13 +3275,13 @@ async function downloadRoundImage(roundNumber, btn) {
         const out = await zip.generateAsync({ type: 'blob' });
         const a = document.createElement('a');
         a.href = URL.createObjectURL(out);
-        a.download = `${(RPL_STATE.tournament.name || 'League').replace(/[^\w\-]+/g, '_')}_Round_Cards.zip`;
+        a.download = `${(RPL_STATE.tournament.name || 'League').replace(/[^\w\-]+/g, '_')}_Week_Cards.zip`;
         a.click();
         setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-        showToast(`${rounds.length} round cards downloaded as ZIP.`, 'success');
+        showToast(`${rounds.length} week cards downloaded as ZIP.`, 'success');
       } catch (err) {
         console.error(err);
-        showToast('Round cards export failed. Try again.', 'error');
+        showToast('Week cards export failed. Try again.', 'error');
       } finally {
         if (btn) { btn.disabled = false; btn.innerHTML = original; }
       }
@@ -3096,7 +3313,7 @@ async function downloadRoundImage(roundNumber, btn) {
             <div class="wa-logo">${T.logoBase64 ? `<img src="${esc(T.logoBase64)}" alt="">` : 'RPL'}</div>
             <div class="wa-title">${esc(T.name)}</div>
           </div>
-          <div class="wa-match">MATCH ${m.matchNumber} &nbsp;•&nbsp; ROUND ${m.round}${m.group ? ` &nbsp;•&nbsp; POOL ${esc(m.group)}` : ''}</div>
+          <div class="wa-match">MATCH ${m.matchNumber} &nbsp;•&nbsp; WEEK ${m.round}${m.group ? ` &nbsp;•&nbsp; POOL ${esc(m.group)}` : ''}</div>
           <div class="wa-vsrow">${side(m.homeTeam)}<div class="wa-vs">VS</div>${side(m.awayTeam)}</div>
           <div class="wa-info">
             <div class="wa-row"><small>Date</small><span>${esc(m.date)}</span></div>
@@ -3639,7 +3856,7 @@ async function downloadRoundImage(roundNumber, btn) {
       el.className = grouped ? ('grid gap-6 ' + (poolKeys().length > 2 ? 'md:grid-cols-2 xl:grid-cols-3' : 'md:grid-cols-2')) : 'grid gap-6';
       el.innerHTML = html;
       const s = document.getElementById('rosterSummary');
-      if (s) s.textContent = `${RPL_STATE.teams.length} teams · ${expected.matches} league matches · ${expected.rounds} rounds · ${matchScopeLabel()}`;
+      if (s) s.textContent = `${RPL_STATE.teams.length} teams · ${expected.matches} league matches · ${expected.rounds} weeks · ${matchScopeLabel()}`;
       const w = document.getElementById('rosterWarnings');
       if (w) w.innerHTML = warns.map(x => `<div class="roster-warn"><i class="ph-fill ph-warning-circle"></i>${x}</div>`).join('');
     }
@@ -3900,6 +4117,7 @@ async function downloadRoundImage(roundNumber, btn) {
         if (!t.code) t.code = String(t.name || 'TEAM').slice(0, 3).toUpperCase();
       });
       RPL_STATE.fixtures = Array.isArray(d.fixtures) ? d.fixtures : [];
+      swapHistory.length = 0; pickedTeam = null;
       const teamById = Object.fromEntries(RPL_STATE.teams.map(t => [t.id, t]));
       RPL_STATE.fixtures.forEach(r => r.matches.forEach(m => ['homeTeam', 'awayTeam'].forEach(k => {
         const t = m[k] && teamById[m[k].id];
@@ -3940,110 +4158,126 @@ async function downloadRoundImage(roundNumber, btn) {
       if (studioOpen) renderPoolCardPreview();
     }
 
-    /* ---------- Complete fixture sheet: A4 portrait, two columns, auto-paginated ---------- */
+    /* ---------- Complete fixture sheet: A4 portrait, grouped by week, auto-paginated ---------- */
     async function downloadFullFixtureImage() {
       if (!guardScheduleFresh()) return;
       syncTournamentInputs();
       const T = RPL_STATE.tournament;
-      const all = RPL_STATE.fixtures.flatMap(r => r.matches);
-      if (!all.length) { showToast('Generate or add matches first.', 'error'); return; }
+      const weeks = RPL_STATE.fixtures.filter(r => r.matches.length);
+      if (!weeks.length) { showToast('Generate or add matches first.', 'error'); return; }
       const btn = document.getElementById('fullImageBtn');
       const original = btn ? btn.innerHTML : '';
       if (btn) { btn.disabled = true; btn.innerHTML = '<i class="ph ph-spinner-gap animate-spin"></i> Building A4'; }
-
-      const themeSel = document.getElementById('scheduleThemeSelect');
-      const light = !!(themeSel && themeSel.value === 'light');
-      const GAP = 12, MINH = 96, MAXH = 190;
-      const PAGE_H = 1754 - 48 - 34, FOOT = 40, HEAD1 = 235, HEADN = 150;
-      const rowsFor = avail => Math.max(1, Math.floor((avail + GAP) / (MINH + GAP)));
-      const cap1 = 2 * rowsFor(PAGE_H - HEAD1 - FOOT - 30), capN = 2 * rowsFor(PAGE_H - HEADN - FOOT - 30);
-      let pages = 1;
-      while (cap1 + capN * (pages - 1) < all.length) pages++;
-      const slices = [];
-      if (pages === 1) slices.push(all);
-      else {
-        const first = Math.min(cap1, Math.ceil(all.length / pages));
-        slices.push(all.slice(0, first));
-        const rest = all.slice(first), per = Math.ceil(rest.length / (pages - 1));
-        for (let i = 0; i < pages - 1; i++) slices.push(rest.slice(i * per, (i + 1) * per));
-      }
-
-      const nameFs = (len, base, minV, step) => Math.max(minV, Math.min(base, base - Math.max(0, len - 22) * step));
-      const teamBlock = (t, side, H) => {
-        const c = /^#[0-9a-f]{6}$/i.test(t.color || '') ? t.color : '#1E3A8A';
-        const nm = String(t.name || '');
-        const fs = Math.round(Math.max(11, Math.min(Math.round(H * 0.115), 19) - Math.max(0, nm.length - 14) * 0.4));
-        const cs = Math.round(H * 0.5);
-        const crest = t.logo ? `<img src="${esc(t.logo)}" alt="">` : `<span class="a4-code">${esc(t.code || nm.slice(0, 3).toUpperCase())}</span>`;
-        return `<div class="a4-team a4-${side}" style="background:linear-gradient(155deg,${c} 0%,${c} 38%,#071022 155%)">
-          <div class="a4-crest" style="width:${cs}px;height:${cs}px;filter:drop-shadow(0 3px 5px rgba(0,0,0,.45))">${crest}</div>
-          <div class="a4-tname" style="font-size:${fs}px">${esc(nm)}</div></div>`;
-      };
-      const cardHTML = (m, H) => {
-        const d = new Date((m.rawDate || '') + 'T00:00:00');
-        const dateTxt = isNaN(d) ? esc(m.date) : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }).toUpperCase();
-        const tabH = Math.round(H * 0.24);
-        const time = fmtTime(m.time) + (m.pitch ? ' · ' + m.pitch : '');
-        return `<div class="a4-card" style="height:${H}px"><div class="a4-in">
-          ${teamBlock(m.homeTeam, 'left', H)}
-          <div class="a4-mid">
-            <div class="a4-tab" style="height:${tabH}px;font-size:${Math.round(tabH * 0.62)}px">Match ${m.matchNumber}</div>
-            <div class="a4-body">
-              <div class="a4-date" style="font-size:${Math.round(H * 0.3)}px">${dateTxt}</div>
-              <div class="a4-sep"></div>
-              <div class="a4-time" style="font-size:${Math.max(15, Math.round(H * 0.135))}px">${esc(time)}</div>
-            </div>
-          </div>
-          ${teamBlock(m.awayTeam, 'right', H)}</div></div>`;
-      };
-
-      const filesBase = T.name.replace(/[^\w\-]+/g, '_');
+      const light = document.getElementById('scheduleThemeSelect')?.value === 'light';
+      let host = null;
       try {
-        if (document.fonts && document.fonts.ready) await document.fonts.ready;
-        for (let i = 0; i < slices.length; i++) {
-          const slice = slices[i], first = i === 0;
-          const logo = T.logoBase64 ? `<img src="${esc(T.logoBase64)}" alt="">` : '<span>' + esc((T.name || 'RPL').split(/\s+/).map(w => w[0]).join('').slice(0, 4).toUpperCase()) + '</span>';
-          const pillFs = Math.round(Math.max(first ? 22 : 16, Math.min(first ? 38 : 28, (first ? 640 : 560) / (0.5 * Math.max(1, String(T.name).length)))));
-          const host = document.createElement('div');
-          host.className = 'fx-host';
-          host.innerHTML = `
-            <div class="a4-sheet${light ? ' a4-light' : ''}">
-              <div class="a4-head${first ? '' : ' a4-compact'}">
-                <div class="a4-logo">${logo}</div>
-                <div class="a4-htext">
-                  <div class="a4-title">Fixtures</div>
-                  <div class="a4-pill" style="font-size:${pillFs}px">${esc(T.name)}</div>
-                  ${first && T.tag ? `<div class="a4-tag">${esc(T.tag)}</div>` : ''}
-                </div>
-              </div>
-              <div class="a4-grid"><div class="a4-cards"></div></div>
-              <div class="a4-foot"><span>${T.sponsors ? `<b>Sponsors:</b> ${esc(T.sponsors)}` : '&nbsp;'}</span><span>${slices.length > 1 ? `Page ${i + 1} of ${slices.length}` : ''}</span></div>
-            </div>`;
-          document.body.appendChild(host);
-          const sheet = host.firstElementChild;
-          const avail = sheet.querySelector('.a4-grid').clientHeight - 30;
-          const rows = Math.ceil(slice.length / 2);
-          const H = Math.max(80, Math.min(MAXH, Math.floor((avail - (rows - 1) * GAP) / rows)));
-          sheet.querySelector('.a4-cards').innerHTML = slice.map(m => cardHTML(m, H)).join('');
+        await loadCardFonts();
+        const pages = buildA4Pages(weeks, light);
+        host = pages.host;
+        const filesBase = T.name.replace(/[^\w\-]+/g, '_');
+        const n = pages.sheets.length;
+        for (let i = 0; i < n; i++) {
+          const sheet = pages.sheets[i];
           await Promise.all([...sheet.querySelectorAll('img')].map(im => im.complete ? null : new Promise(r => { im.onload = im.onerror = r; })));
           await new Promise(r => setTimeout(r, 150));
           const canvas = await snapCanvas(sheet, { scale: 2, backgroundColor: light ? '#F7F3E6' : '#050B1A', useCORS: true, logging: false });
-          host.remove();
           const a = document.createElement('a');
-          a.download = `${filesBase}_Fixtures_A4${slices.length > 1 ? '_p' + (i + 1) : ''}.png`;
+          a.download = `${filesBase}_Fixtures_A4${n > 1 ? '_p' + (i + 1) : ''}.png`;
           a.href = canvas.toDataURL('image/png');
           a.click();
-          if (i < slices.length - 1) await new Promise(r => setTimeout(r, 500));
+          if (i < n - 1) await new Promise(r => setTimeout(r, 500));
         }
-        showToast(slices.length > 1 ? `Fixture sheet downloaded: ${slices.length} A4 pages.` : 'A4 fixture sheet downloaded.', 'success');
+        showToast(n > 1 ? `Fixture sheet downloaded: ${n} A4 pages.` : 'A4 fixture sheet downloaded.', 'success');
       } catch (err) {
         console.error(err);
-        document.querySelectorAll('.fx-host .a4-sheet').forEach(s => s.parentElement.remove());
         showToast('Image export failed. Try again.', 'error');
       } finally {
+        if (host) host.remove();
         if (btn) { btn.disabled = false; btn.innerHTML = original; }
         setStale(scheduleIsStale());
       }
+    }
+
+    async function loadCardFonts() {
+      if (!document.fonts) return;
+      const faces = ['600', '700', '800', '900'].map(w => `${w} 20px "Barlow Condensed"`).concat(['600', '700', '800'].map(w => `${w} 20px Manrope`));
+      try { await Promise.all(faces.map(f => document.fonts.load(f))); await document.fonts.ready; } catch (e) {}
+    }
+
+    /* Lays the weeks out on one or more A4 sheets. Tries the roomiest layout that fits on one page first. */
+    function buildA4Pages(weeks, light) {
+      const T = RPL_STATE.tournament;
+      const logo = T.logoBase64 ? `<img src="${esc(T.logoBase64)}" alt="">` : '<span>' + esc((T.name || 'RPL').split(/\s+/).map(w => w[0]).join('').slice(0, 4).toUpperCase()) + '</span>';
+      const crest = t => `<span class="a4-crest" style="--c:${esc(t.color || '#1E3A8A')}">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : esc(t.code || '')}</span>`;
+      const match = m => `
+        <div class="a4-match">
+          <div class="a4-meta"><b>Match ${m.matchNumber}</b><span>${esc(venueLabel(m))}</span><b>${m.group ? 'Pool ' + esc(m.group) : ''}</b></div>
+          <div class="a4-line">
+            <div class="a4-side a4-home" style="--c:${esc(m.homeTeam.color)}"><span class="a4-tname">${esc(m.homeTeam.name)}</span>${crest(m.homeTeam)}</div>
+            <div class="a4-when"><b>${esc(fmtTime(m.time))}</b><span>VS</span></div>
+            <div class="a4-side a4-away" style="--c:${esc(m.awayTeam.color)}">${crest(m.awayTeam)}<span class="a4-tname">${esc(m.awayTeam.name)}</span></div>
+          </div>
+        </div>`;
+      const week = (w, matches, cont) => {
+        const d = new Date(w.rawDate + 'T00:00:00');
+        const date = isNaN(d) ? w.date : d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+        return `<section class="a4-week"><div class="a4-whead"><b>Week ${w.roundNumber}${cont ? ' (cont.)' : ''}</b><i></i><span>${esc(date)}</span></div><div class="a4-matches">${matches.map(match).join('')}</div></section>`;
+      };
+
+      const host = document.createElement('div');
+      host.className = 'fx-host';
+      document.body.appendChild(host);
+      const sheets = [];
+      const newSheet = (mode) => {
+        const first = !sheets.length;
+        const wrap = document.createElement('div');
+        wrap.innerHTML = `
+          <div class="a4-sheet ${mode}${light ? ' a4-light' : ''}">
+            <div class="a4-head${first ? '' : ' a4-compact'}">
+              <div class="a4-logo">${logo}</div>
+              <div class="a4-htext">
+                <div class="a4-title" style="font-size:${first ? (String(T.name).length > 26 ? 60 : 72) : 44}px">${esc(T.name)}</div>
+                <div class="a4-pill">Full Fixtures</div>
+                ${first && T.tag ? `<div class="a4-tag">${esc(T.tag)}</div>` : ''}
+              </div>
+            </div>
+            <div class="a4-weeks"></div>
+            <div class="a4-foot"><span>${T.sponsors ? `<b>Sponsors:</b> ${esc(T.sponsors)}` : esc((T.venues || []).join(' · '))}</span><span class="a4-page"></span></div>
+          </div>`;
+        const s = wrap.firstElementChild;
+        host.appendChild(s);
+        sheets.push(s);
+        return s.querySelector('.a4-weeks');
+      };
+      const fits = box => box.scrollHeight <= box.clientHeight + 1;
+
+      let done = false;
+      for (const mode of ['a4-one', 'a4-two a4-tall', 'a4-two']) {
+        const box = newSheet(mode);
+        box.innerHTML = weeks.map(w => week(w, w.matches)).join('');
+        if (fits(box)) { done = true; break; }
+        host.innerHTML = ''; sheets.length = 0;
+      }
+      if (!done) {
+        let box = newSheet('a4-two');
+        const add = html => { box.insertAdjacentHTML('beforeend', html); if (fits(box)) return true; box.lastElementChild.remove(); return false; };
+        for (const w of weeks) {
+          if (add(week(w, w.matches))) continue;
+          if (box.children.length) box = newSheet('a4-two');
+          if (add(week(w, w.matches))) continue;
+          // one week is bigger than a page: split it, two matches (one row) at a time
+          let rest = w.matches, cont = false;
+          while (rest.length) {
+            let n = rest.length;
+            while (n > 2 && !add(week(w, rest.slice(0, n), cont))) n -= 2;
+            if (n <= 2) box.insertAdjacentHTML('beforeend', week(w, rest.slice(0, n), cont));
+            rest = rest.slice(n); cont = true;
+            if (rest.length) box = newSheet('a4-two');
+          }
+        }
+      }
+      if (sheets.length > 1) sheets.forEach((s, i) => { s.querySelector('.a4-page').textContent = `Page ${i + 1} of ${sheets.length}`; });
+      return { host, sheets };
     }
 
 
@@ -4068,7 +4302,7 @@ async function downloadRoundImage(roundNumber, btn) {
       try { hide = localStorage.getItem(HELP_HIDE_KEY) === '1'; } catch (e) {}
       if (!hide) setTimeout(openHelpModal, 500);
     });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeHelpModal(); closeMatchEditModal(); closeTeamModal(); } });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeHelpModal(); closeMatchEditModal(); closeTeamModal(); closeCalendar(); if (pickedTeam) cancelTeamPick(); } });
 
     /* App logo: SquareCut logo is embedded in this file (header, hero, footer, favicon) */
     function initAppLogo() {
@@ -4080,8 +4314,89 @@ async function downloadRoundImage(roundNumber, btn) {
       try { localStorage.removeItem('sfc_app_logo'); } catch (e) {}
     }
 
+    /* ---------- Calendar picker (replaces the browser's date box on the setup page) ---------- */
+    let dpPop = null, dpInput = null, dpMonth = null;
+    function initDatePickers() {
+      [['cfgStartDate', 'Choose opening date'], ['cfgBlackoutDate', 'Choose a date to skip']].forEach(([id, empty]) => {
+        const input = document.getElementById(id);
+        if (!input) return;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'dp-trigger' + (id === 'cfgBlackoutDate' ? ' flex-1' : '');
+        btn.id = id + 'Btn';
+        btn.setAttribute('aria-haspopup', 'dialog');
+        btn.setAttribute('aria-expanded', 'false');
+        const paint = () => {
+          btn.innerHTML = `<span class="dp-ico"><i class="ph-bold ph-calendar-blank"></i></span><span class="dp-text">${input.value ? esc(fmtDateLabel(input.value)) : empty}</span><i class="ph-bold ph-caret-down"></i>`;
+        };
+        // keep the button label right when other code sets input.value
+        const native = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value');
+        Object.defineProperty(input, 'value', { get() { return native.get.call(this); }, set(v) { native.set.call(this, v); paint(); } });
+        input.type = 'hidden';
+        input.after(btn);
+        btn.addEventListener('click', e => { e.preventDefault(); if (dpInput === input) closeCalendar(); else openCalendar(input, btn); });
+        paint();
+      });
+      document.addEventListener('pointerdown', e => { if (dpPop && !dpPop.contains(e.target) && !e.target.closest('.dp-trigger')) closeCalendar(); });
+      window.addEventListener('resize', closeCalendar);
+    }
+
+    function openCalendar(input, btn) {
+      closeCalendar();
+      dpInput = input;
+      const base = new Date((input.value || RPL_STATE.tournament.startDate) + 'T00:00:00');
+      dpMonth = new Date(base.getFullYear(), base.getMonth(), 1);
+      dpPop = document.createElement('div');
+      dpPop.className = 'dp-pop';
+      dpPop.setAttribute('role', 'dialog');
+      dpPop.setAttribute('aria-label', 'Calendar');
+      document.body.appendChild(dpPop);
+      btn.setAttribute('aria-expanded', 'true');
+      drawCalendar();
+      const r = btn.getBoundingClientRect();
+      const left = Math.max(8, Math.min(r.left, document.documentElement.clientWidth - dpPop.offsetWidth - 8));
+      dpPop.style.left = (left + window.scrollX) + 'px';
+      dpPop.style.top = (r.bottom + window.scrollY + 6) + 'px';
+      dpPop.scrollIntoView({ block: 'nearest' });
+    }
+
+    function drawCalendar() {
+      const y = dpMonth.getFullYear(), mo = dpMonth.getMonth();
+      const lead = (new Date(y, mo, 1).getDay() + 6) % 7, days = new Date(y, mo + 1, 0).getDate();
+      const skip = blackoutSet(), today = dateKey(new Date());
+      let cells = DAY_KEYS.map(k => `<span class="dp-dow">${DAY_SHORT[k].slice(0, 2)}</span>`).join('') + '<span></span>'.repeat(lead);
+      for (let i = 1; i <= days; i++) {
+        const d = new Date(y, mo, i), key = dateKey(d);
+        const cls = ['dp-day', skip.has(key) ? 'skip' : isMatchDay(d) ? 'match' : '', key === today ? 'today' : '', key === dpInput.value ? 'sel' : ''].join(' ');
+        cells += `<button type="button" class="${cls}" data-day="${key}" aria-label="${esc(fmtDateLabel(key))}">${i}</button>`;
+      }
+      dpPop.innerHTML = `
+        <div class="dp-head">
+          <button type="button" class="dp-nav" data-nav="-1" aria-label="Previous month"><i class="ph-bold ph-caret-left"></i></button>
+          <b>${dpMonth.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}</b>
+          <button type="button" class="dp-nav" data-nav="1" aria-label="Next month"><i class="ph-bold ph-caret-right"></i></button>
+        </div>
+        <div class="dp-grid">${cells}</div>
+        <div class="dp-legend"><span><i style="background:#3FAE35"></i>Match day</span><span><i style="background:#EF4444"></i>Skipped</span><span><i style="background:#E0AE33"></i>Selected</span></div>`;
+      dpPop.querySelectorAll('[data-nav]').forEach(b => b.onclick = () => { dpMonth.setMonth(dpMonth.getMonth() + Number(b.dataset.nav)); drawCalendar(); });
+      dpPop.querySelectorAll('[data-day]').forEach(b => b.onclick = () => {
+        const input = dpInput;
+        input.value = b.dataset.day;
+        closeCalendar();
+        input.dispatchEvent(new Event('change'));
+      });
+    }
+
+    function closeCalendar() {
+      if (!dpPop) return;
+      dpPop.remove(); dpPop = null;
+      document.getElementById(dpInput.id + 'Btn')?.setAttribute('aria-expanded', 'false');
+      dpInput = null;
+    }
+
     window.addEventListener('DOMContentLoaded', () => {
       initTheme();
+      initDatePickers();
       initAppLogo();
       loadSamplePreset('rpl8_groups', false, false);
       renderDayChips();
