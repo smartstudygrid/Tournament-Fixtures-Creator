@@ -342,47 +342,47 @@
     .stale-banner{background:rgba(239,68,68,.10)!important;border-color:rgba(239,68,68,.5)!important;color:#FCA5A5!important}
     .stale-banner i{color:#F87171}
     /* ---------- Week cards (phone-first, one image per week) ---------- */
-    .rc-sheet{box-sizing:border-box;width:1080px;min-height:1350px;padding:40px 42px 30px;position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;color:#fff;font-family:Manrope,sans-serif;background:radial-gradient(820px 520px at 50% 14%,var(--accglow,rgba(47,123,255,.45)),transparent 70%),linear-gradient(180deg,var(--pbase,#08122E) 0%,#0B1838 40%,#050A18 100%)}
+    .rc-sheet{box-sizing:border-box;width:1080px;min-height:1350px;padding:54px 54px 36px;position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;color:#fff;font-family:Manrope,sans-serif;background:radial-gradient(900px 620px at 88% 8%,var(--accglow,rgba(38,92,255,.42)),transparent 68%),radial-gradient(800px 700px at 0% 100%,var(--accglow2,rgba(20,184,166,.16)),transparent 70%),repeating-linear-gradient(115deg,rgba(255,255,255,.018) 0 2px,transparent 2px 14px),linear-gradient(170deg,var(--pbase,#0A1230) 0%,#070C1F 55%,#03060F 100%)}
     .rc-sheet *{box-sizing:border-box}
-    .rc-sheet::after{content:"";position:absolute;inset:14px;border:3px solid var(--acc,#E8B93C);border-radius:26px;opacity:.75;pointer-events:none}
-    .rc-art{position:absolute;left:0;z-index:-1}
-    .rc-art-top{top:0}
-    .rc-art-bottom{bottom:0}
-    .rc-top{display:flex;flex-direction:column;align-items:center;text-align:center}
-    .rc-logo{width:128px;height:128px;flex:none;border-radius:50%;border:6px solid #F6D77A;background:#0B1A2E;display:flex;align-items:center;justify-content:center;overflow:hidden;font:700 36px/1 Fraunces,serif;color:#F6D77A;box-shadow:0 7px 0 #8A6314,0 18px 30px rgba(0,0,0,.6),0 0 50px rgba(246,215,122,.45)}
+    .rc-seam{position:absolute;top:0;left:0;z-index:-1;color:var(--acc,#E8C066);opacity:.42}
+    .rc-top{display:flex;align-items:center;gap:22px}
+    .rc-logo{width:108px;height:108px;flex:none;border-radius:50%;border:3px solid var(--acc,#E8C066);background:#0B1430;display:flex;align-items:center;justify-content:center;overflow:hidden;font:800 30px/1 Manrope,sans-serif;color:var(--acc2,#F6D98E)}
     .rc-logo img{width:100%;height:100%;object-fit:cover;display:block}
-    .rc-title{margin-top:18px;font:900 58px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.03em;text-shadow:0 2px 0 #9DB1D6,0 4px 0 #5C719B,0 6px 0 #2D3E66,0 12px 18px rgba(0,0,0,.7)}
-    .rc-tag{margin-top:6px;font:700 17px/1.3 Manrope,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#CFE0FF}
-    .rc-hero{display:flex;align-items:center;justify-content:center;gap:30px;margin-top:8px;height:190px}
-    .rc-heroball{width:132px;height:132px;filter:drop-shadow(0 16px 14px rgba(0,0,0,.6))}
-    .rc-stumps{width:132px;display:flex;justify-content:center;transform:rotate(5deg)}
-    .rc-rname{font:italic 900 156px/1.15 'Barlow Condensed',sans-serif;text-transform:uppercase;white-space:nowrap;padding:0 14px;color:#FFDF7E;text-shadow:0 1px 0 #E9B93C,0 3px 0 #D29E27,0 5px 0 #B98616,0 7px 0 #9C6E0D,0 9px 0 #7E5708,0 11px 0 #5F4004,0 13px 0 #402A02,0 24px 28px rgba(0,0,0,.75),0 0 60px rgba(255,196,60,.35)}
-    .rc-rdate{align-self:center;margin-top:4px;padding:9px 46px;font:800 34px/1.3 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.14em;white-space:nowrap;background:linear-gradient(180deg,#E8323F,#A30F1C);clip-path:polygon(24px 0,100% 0,calc(100% - 24px) 100%,0 100%)}
-    .rc-list{display:flex;flex-direction:column;justify-content:center;gap:26px;margin-top:30px;flex:1}
-    .rc-match{filter:drop-shadow(0 16px 16px rgba(0,0,0,.55))}
-    .rc-plate{position:relative;display:grid;grid-template-columns:1fr 1fr;height:150px;border-radius:22px;border:3px solid rgba(255,255,255,.55);background:#0B1530;box-shadow:0 9px 0 #020611}
-    .rc-team{display:flex;align-items:center;gap:16px;min-width:0;padding:6px 72px 0 18px;border-radius:19px 0 0 19px;background:linear-gradient(180deg,rgba(255,255,255,.24) 0%,rgba(255,255,255,.04) 46%,rgba(0,0,0,.34) 100%),linear-gradient(100deg,var(--c) 0%,color-mix(in srgb,var(--c) 55%,#0B1530) 55%,#0B1530 100%)}
-    .rc-away{flex-direction:row-reverse;text-align:right;padding:6px 18px 0 72px;border-radius:0 19px 19px 0;background:linear-gradient(180deg,rgba(255,255,255,.24) 0%,rgba(255,255,255,.04) 46%,rgba(0,0,0,.34) 100%),linear-gradient(260deg,var(--c) 0%,color-mix(in srgb,var(--c) 55%,#0B1530) 55%,#0B1530 100%)}
-    .rc-crest{width:112px;height:112px;flex:none;padding:6px;border-radius:50%;background:linear-gradient(145deg,#FFFFFF 0%,#C9D2E3 35%,#6C7891 70%,#E8EDF7 100%);box-shadow:0 7px 0 rgba(0,0,0,.5),0 12px 18px rgba(0,0,0,.45)}
-    .rc-crest>span{width:100%;height:100%;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 28%,#24365F,#070D1F 75%);font:800 27px Manrope,sans-serif}
+    .rc-hd{min-width:0;flex:1}
+    .rc-title{font:800 44px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em}
+    .rc-tag{margin-top:6px;font:600 16px/1.3 Manrope,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#9FB0D4}
+    .rc-hero{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-top:30px}
+    .rc-rname{display:flex;flex-direction:column;text-transform:uppercase;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:900}
+    .rc-rname small{font-size:56px;line-height:1;letter-spacing:.5em;color:var(--acc2,#F6D98E)}
+    .rc-rname span{font-size:216px;line-height:.98;letter-spacing:-.005em;padding-right:14px}
+    .rc-num{font:italic 900 330px/.86 'Barlow Condensed',sans-serif;padding:0 26px 0 6px;background:linear-gradient(165deg,#FFF6D5 8%,var(--acc2,#F2CE73) 34%,var(--acc,#B9861F) 62%,#FFF0B8 78%,var(--acc,#8C6214) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(10px 10px 0 rgba(0,0,0,.55))}
+    .rc-rdate{display:flex;align-items:center;gap:22px;margin-top:22px;font:800 34px/1.2 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.14em;white-space:nowrap}
+    .rc-rdate b{font-weight:800;color:var(--acc2,#F6D98E)}
+    .rc-rdate i,.rc-foot i{flex:1;height:2px;background:linear-gradient(90deg,var(--acc,#E8C066),transparent)}
+    .rc-list{display:flex;flex-direction:column;justify-content:center;gap:24px;margin-top:30px;flex:1}
+    .rc-match{filter:drop-shadow(0 18px 18px rgba(0,0,0,.6))}
+    .rc-plate{position:relative;display:grid;grid-template-columns:1fr 1fr;column-gap:6px;height:148px;background:#050A18}
+    .rc-team{position:relative;display:flex;align-items:center;gap:18px;min-width:0;padding:0 100px 0 20px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,0) 42%,rgba(0,0,0,.3)),linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 62%,#060B1C) 46%,color-mix(in srgb,var(--c) 16%,#0A1129));border-top:2px solid rgba(255,255,255,.45)}
+    .rc-away{flex-direction:row-reverse;text-align:right;padding:0 20px 0 100px;background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,0) 42%,rgba(0,0,0,.3)),linear-gradient(270deg,var(--c),color-mix(in srgb,var(--c) 62%,#060B1C) 46%,color-mix(in srgb,var(--c) 16%,#0A1129))}
+    .rc-crest{width:112px;height:112px;flex:none;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;background:rgba(3,7,18,.82);box-shadow:0 0 0 3px rgba(255,255,255,.92),0 10px 22px rgba(0,0,0,.5);font:800 30px Manrope,sans-serif}
     .rc-crest img{width:100%;height:100%;object-fit:cover;display:block}
-    .rc-name{flex:1;min-width:0;font:italic 900 40px/1.08 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em;overflow-wrap:break-word;text-shadow:0 3px 0 rgba(0,0,0,.55),0 6px 12px rgba(0,0,0,.5)}
-    .rc-ball{position:absolute;left:50%;top:50%;width:108px;height:108px;margin:-54px 0 0 -54px;filter:drop-shadow(0 10px 10px rgba(0,0,0,.65))}
-    .rc-ball b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:italic 900 46px/1 'Barlow Condensed',sans-serif;text-shadow:0 3px 0 #4A0509,0 0 14px rgba(0,0,0,.7)}
-    .rc-mno,.rc-pool{position:absolute;top:-15px;padding:3px 18px;border-radius:8px;font:800 15px/1.4 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;box-shadow:0 4px 0 rgba(0,0,0,.45)}
-    .rc-mno{left:22px;background:linear-gradient(180deg,#FFE9A8,#E0AE33);color:#14100A}
-    .rc-pool{right:22px;background:linear-gradient(180deg,#FFFFFF,#C9D2E3);color:#0B1530}
-    .rc-info{position:relative;display:flex;justify-content:center;align-items:center;gap:18px;width:max-content;max-width:92%;margin:9px auto 0;padding:5px 30px 7px;border-radius:0 0 18px 18px;background:linear-gradient(180deg,#1B2A4F,#0A1228);border:2px solid rgba(255,255,255,.22);border-top:0}
-    .rc-info b{font:900 32px/1.2 'Barlow Condensed',sans-serif;color:#FFDF7E;white-space:nowrap}
-    .rc-info span{min-width:0;font:700 19px/1.3 Manrope,sans-serif;color:#DCE7FF;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .rc-dense .rc-list{gap:20px}
-    .rc-dense .rc-plate{height:104px}
-    .rc-dense .rc-crest{width:80px;height:80px}
+    .rc-name{flex:1;min-width:0;font:italic 900 42px/1.02 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em;overflow-wrap:break-word;text-shadow:0 3px 10px rgba(0,0,0,.6)}
+    .rc-mid{position:absolute;left:50%;top:-8px;bottom:-8px;width:172px;margin-left:-86px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#0A1026;background:linear-gradient(165deg,#FFF7DA,var(--acc2,#F2CE73) 45%,var(--acc,#C4922A));clip-path:polygon(24px 0,100% 0,calc(100% - 24px) 100%,0 100%)}
+    .rc-mid b{font:italic 900 54px/1 'Barlow Condensed',sans-serif;white-space:nowrap;padding-right:4px}
+    .rc-mid span{margin-top:2px;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.32em;padding-left:.32em}
+    .rc-info{display:grid;grid-template-columns:190px 1fr 190px;align-items:center;gap:12px;padding:10px 22px;background:linear-gradient(180deg,#141E40,#0C1430);font:700 17px/1.3 Manrope,sans-serif;text-transform:uppercase;letter-spacing:.16em;color:#B7C5E6;clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,16px 100%)}
+    .rc-mno,.rc-pool{color:var(--acc2,#F6D98E);font-weight:800;white-space:nowrap}
+    .rc-pool{text-align:right}
+    .rc-venue{text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .rc-dense .rc-list{gap:14px}
+    .rc-dense .rc-plate{height:100px}
+    .rc-dense .rc-crest{width:76px;height:76px;font-size:22px}
     .rc-dense .rc-name{font-size:32px}
-    .rc-dense .rc-ball{transform:scale(.72)}
-    .rc-foot{margin-top:30px;padding:12px 24px;border-radius:16px;background:rgba(3,8,20,.82);border:2px solid rgba(246,215,122,.4);display:flex;justify-content:space-between;gap:16px;font:700 20px Manrope,sans-serif;color:#DCE7FF}
-    .rc-foot b{color:#F6D77A}
+    .rc-dense .rc-mid b{font-size:40px}
+    .rc-dense .rc-info{padding:5px 22px}
+    .rc-foot{display:flex;align-items:center;gap:20px;margin-top:32px;font:700 17px Manrope,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#9FB0D4}
     .rc-foot span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+    .rc-foot i{height:1px;opacity:.6}
     /* ---------- Pool draw card (export sheet) — phone-first portrait, 2 pool columns ---------- */
     .pc-sheet{box-sizing:border-box;width:1080px;padding:56px 44px 44px;position:relative;color:#F1ECDF;font-family:Manrope,sans-serif;background:radial-gradient(760px 420px at 50% -6%,var(--accglow,rgba(232,185,60,.22)),transparent 62%),radial-gradient(520px 520px at 100% 100%,var(--accglow2,rgba(47,107,255,.10)),transparent 70%),linear-gradient(170deg,var(--pbase,#0B1226) 0%,#0A1424 45%,#050810 100%);border:5px solid var(--acc,#C8A456)}
     .pc-sheet *{box-sizing:border-box}
@@ -1499,7 +1499,7 @@
       </div>
 
       <div id="cloudLocked" class="space-y-3">
-        <p class="text-xs text-slate-400">Enter the passcode to see the shared projects.</p>
+        <p class="text-xs text-slate-400">Enter the passcode to see the shared projects. This browser will keep you logged in until you press Lock.</p>
         <input type="password" id="cloudPass" autocomplete="off" onkeydown="if(event.key==='Enter')cloudUnlock()" class="w-full bg-[#080D1A] border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500" placeholder="Passcode">
         <p id="cloudLockMsg" class="hidden text-xs text-red-400"></p>
         <button type="button" id="cloudUnlockBtn" onclick="cloudUnlock()" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs flex items-center gap-1.5"><i class="ph-bold ph-lock-key-open"></i> Unlock</button>
@@ -3258,62 +3258,23 @@
       st.setProperty('--pbase', th.base);
     }
 
-    /* Hand-drawn SVG artwork for the week card: cricket ball, stumps, floodlit ground */
-    let artSeq = 0;
-    function ballSVG(size) {
-      const id = 'ball' + (++artSeq);
-      return `<svg width="${size}" height="${size}" viewBox="0 0 100 100">
-        <defs><radialGradient id="${id}" cx="34%" cy="28%" r="78%"><stop offset="0" stop-color="#FF7A6B"/><stop offset=".3" stop-color="#D8232A"/><stop offset=".75" stop-color="#8E0F18"/><stop offset="1" stop-color="#3D0408"/></radialGradient></defs>
-        <circle cx="50" cy="50" r="48" fill="url(#${id})"/>
-        <g fill="none" transform="rotate(-32 50 50)">
-          <path d="M3 50 Q50 62 97 50" stroke="#5A060C" stroke-width="9"/>
-          <path d="M4 46 Q50 58 96 46M4 54 Q50 66 96 54" stroke="#FBE9C6" stroke-width="2.2" stroke-dasharray="3.5 3"/>
-          <path d="M3 50 Q50 62 97 50" stroke="#FBE9C6" stroke-width="1"/>
-        </g>
-        <ellipse cx="34" cy="25" rx="17" ry="9" fill="#fff" opacity=".35" transform="rotate(-30 34 25)"/>
-      </svg>`;
-    }
-    function stumpsSVG() {
-      const id = 'wood' + (++artSeq);
-      const stump = x => `<rect x="${x}" y="24" width="13" height="136" rx="5" fill="url(#${id})"/>`;
-      return `<svg width="104" height="168" viewBox="0 0 104 168">
-        <defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="#8A5A1E"/><stop offset=".35" stop-color="#FFE3A3"/><stop offset="1" stop-color="#7A4A12"/></linearGradient></defs>
-        <ellipse cx="52" cy="160" rx="50" ry="7" fill="#000" opacity=".45"/>
-        ${stump(14)}${stump(46)}${stump(78)}
-        <rect x="16" y="13" width="36" height="9" rx="4" fill="url(#${id})"/><rect x="53" y="13" width="36" height="9" rx="4" fill="url(#${id})"/>
-      </svg>`;
-    }
-    function stadiumSVG() {
-      const id = 'sky' + (++artSeq);
-      const tower = (x, tilt) => {
-        let lamps = '';
-        for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) lamps += `<circle cx="${c * 25 - 50}" cy="${r * 23 - 23}" r="15" fill="url(#${id}g)"/><circle cx="${c * 25 - 50}" cy="${r * 23 - 23}" r="7" fill="#fff"/>`;
-        return `<path d="M${x - 6} 110 L${x - 16} 520 H${x + 16} L${x + 6} 110Z" fill="#1B2A4A"/>
-          <g transform="translate(${x} 92) rotate(${tilt})"><rect x="-70" y="-42" width="140" height="84" rx="10" fill="#0B1428" stroke="#3B4F78" stroke-width="3"/>${lamps}</g>`;
-      };
-      let crowd = '';
-      const tint = ['#F5D67B', '#7DD3FC', '#FFFFFF', '#FCA5A5', '#86EFAC'];
-      for (let i = 0; i < 520; i++) crowd += `<circle cx="${(i * 137.5) % 1080}" cy="${438 + (i * 53) % 88}" r="${1.4 + (i % 3) * .7}" fill="${tint[i % 5]}" opacity="${.18 + (i % 4) * .1}"/>`;
-      return `<svg class="rc-art rc-art-top" width="1080" height="560" viewBox="0 0 1080 560">
-        <defs>
-          <radialGradient id="${id}g"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#9CC8FF" stop-opacity="0"/></radialGradient>
-          <linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE6FF" stop-opacity=".34"/><stop offset="1" stop-color="#CFE6FF" stop-opacity="0"/></linearGradient>
-          <linearGradient id="${id}f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".5" stop-color="#050A18" stop-opacity=".85"/><stop offset="1" stop-color="#050A18" stop-opacity="0"/></linearGradient>
-        </defs>
-        <path d="M70 100 L430 560 L-80 560Z M70 100 L760 420 L560 560Z M1010 100 L650 560 L1160 560Z M1010 100 L320 420 L520 560Z" fill="url(#${id}b)"/>
-        <rect y="390" width="1080" height="170" fill="url(#${id}f)"/>
-        ${crowd}
-        ${tower(86, -12)}${tower(994, 12)}
-      </svg>`;
-    }
-    function groundSVG() {
-      const id = 'turf' + (++artSeq);
-      return `<svg class="rc-art rc-art-bottom" width="1080" height="330" viewBox="0 0 1080 330">
-        <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F7A3A" stop-opacity="0"/><stop offset=".4" stop-color="#1F7A3A" stop-opacity=".75"/><stop offset="1" stop-color="#0B3D1E"/></linearGradient></defs>
-        <path d="M-200 330 Q540 -10 1280 330Z" fill="url(#${id})"/>
-        <path d="M440 110 H640 L800 330 H280Z" fill="#C9A66B" opacity=".55"/>
-        <path d="M424 132 H656 M330 262 H750" stroke="#fff" stroke-width="4" opacity=".6"/>
-        <path d="M-40 300 Q540 20 1120 300" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="14 12" opacity=".35"/>
+    /* The one cricket motif on the week card: a ball seam (two welts and their cross-stitches) sweeping across the background */
+    function seamSVG(h) {
+      const P = [[-80, 610], [330, 250], [720, 640], [1160, 120]];
+      const at = t => { const u = 1 - t; return [0, 1].map(i => u * u * u * P[0][i] + 3 * u * u * t * P[1][i] + 3 * u * t * t * P[2][i] + t * t * t * P[3][i]); };
+      const offset = d => Array.from({ length: 121 }, (_, n) => {
+        const t = n / 120, a = at(Math.max(0, t - .004)), b = at(Math.min(1, t + .004)), c = at(t);
+        const dx = b[0] - a[0], dy = b[1] - a[1], len = Math.hypot(dx, dy) || 1;
+        return { x: c[0] - dy / len * d, y: c[1] + dx / len * d, tx: dx / len, ty: dy / len };
+      });
+      const line = (d, w, o) => `<polyline points="${offset(d).map(q => q.x.toFixed(1) + ',' + q.y.toFixed(1)).join(' ')}" fill="none" stroke="currentColor" stroke-width="${w}" opacity="${o}"/>`;
+      const stitches = (d, lean) => offset(d).filter((_, i) => i % 2 === 0).map(q => {
+        const nx = -q.ty, ny = q.tx, ex = nx * 11 + q.tx * 7 * lean, ey = ny * 11 + q.ty * 7 * lean;
+        return `M${(q.x - ex).toFixed(1)} ${(q.y - ey).toFixed(1)}L${(q.x + ex).toFixed(1)} ${(q.y + ey).toFixed(1)}`;
+      }).join('');
+      return `<svg class="rc-seam" width="1080" height="${h}" viewBox="0 0 1080 ${h}">
+        ${line(-46, 2, .35)}${line(-7, 3, .5)}${line(7, 3, .5)}${line(46, 2, .35)}
+        <path d="${stitches(-26, 1)}${stitches(26, -1)}" stroke="currentColor" stroke-width="4" stroke-linecap="round" opacity=".55"/>
       </svg>`;
     }
 
@@ -3321,41 +3282,48 @@
       const T = RPL_STATE.tournament;
       const first = round.matches[0] || {};
       const hash = '#' + (T.name || 'League').replace(/[^A-Za-z0-9]+/g, '');
+      const crest = t => `<span class="rc-crest">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : `<span>${esc(t.code)}</span>`}</span>`;
       const team = (t, side) => `
         <div class="rc-team rc-${side}" style="--c:${esc(t.color)}">
-          <span class="rc-crest"><span>${t.logo ? `<img src="${esc(t.logo)}" alt="">` : esc(t.code)}</span></span>
-          <span class="rc-name">${esc(t.name)}</span>
+          ${crest(t)}<span class="rc-name">${esc(t.name)}</span>
         </div>`;
-      const rows = round.matches.map(m => `
+      const rows = round.matches.map(m => {
+        const [clock, ampm] = fmtTime(m.time).split(' ');
+        return `
         <div class="rc-match">
           <div class="rc-plate">
             ${team(m.homeTeam, 'home')}${team(m.awayTeam, 'away')}
-            <span class="rc-mno">Match ${m.matchNumber}</span>
-            ${m.group ? `<span class="rc-pool">Pool ${esc(m.group)}</span>` : ''}
-            <div class="rc-ball">${ballSVG(108)}<b>VS</b></div>
+            <div class="rc-mid"><b>${esc(clock || '')}</b><span>${esc(ampm || '')}</span></div>
           </div>
-          <div class="rc-info"><b>${esc(fmtTime(m.time))}</b><span>${esc(venueLabel(m))}</span></div>
-        </div>`).join('');
+          <div class="rc-info">
+            <span class="rc-mno">Match ${m.matchNumber}</span>
+            <span class="rc-venue">${esc(venueLabel(m))}</span>
+            <span class="rc-pool">${m.group ? 'Pool ' + esc(m.group) : ''}</span>
+          </div>
+        </div>`;
+      }).join('');
       const d = new Date((first.rawDate || '') + 'T00:00:00');
-      const date = isNaN(d) ? (first.date || '') : d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).replace(',', ' ·');
+      const day = isNaN(d) ? '' : d.toLocaleDateString('en-GB', { weekday: 'long' });
+      const date = isNaN(d) ? (first.date || '') : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
       const div = document.createElement('div');
       div.className = 'rc-sheet' + (round.matches.length > 6 ? ' rc-dense' : '');
       applyCardTheme(div);
       div.innerHTML = `
-        ${stadiumSVG()}${groundSVG()}
+        ${seamSVG(640)}
         <div class="rc-top">
           <div class="rc-logo">${T.logoBase64 ? `<img src="${esc(T.logoBase64)}" alt="">` : 'RPL'}</div>
-          <div class="rc-title">${esc(T.name)}</div>
-          <div class="rc-tag">${esc(T.tag)}</div>
+          <div class="rc-hd">
+            <div class="rc-title">${esc(T.name)}</div>
+            <div class="rc-tag">${esc(T.tag)}</div>
+          </div>
         </div>
         <div class="rc-hero">
-          <div class="rc-heroball">${ballSVG(132)}</div>
-          <div class="rc-rname" data-text="Week ${round.roundNumber}">Week ${round.roundNumber}</div>
-          <div class="rc-stumps">${stumpsSVG()}</div>
+          <div class="rc-rname"><small>Match</small><span>Week</span></div>
+          <div class="rc-num">${String(round.roundNumber).padStart(2, '0')}</div>
         </div>
-        <div class="rc-rdate">${esc(date)}</div>
+        <div class="rc-rdate"><b>${esc(day)}</b><i></i><span>${esc(date)}</span></div>
         <div class="rc-list">${rows}</div>
-        <div class="rc-foot"><span><b>Week ${round.roundNumber}</b> of ${totalRounds}</span><span>${esc(T.sponsors ? 'Sponsors: ' + T.sponsors : hash)}</span></div>`;
+        <div class="rc-foot"><span>Week ${round.roundNumber} of ${totalRounds}</span><i></i><span>${esc(T.sponsors ? 'Sponsors: ' + T.sponsors : hash)}</span></div>`;
       return div;
     }
 
@@ -4115,7 +4083,7 @@ async function downloadRoundImage(roundNumber, btn) {
       document.getElementById('cloudName').value = window.__cloud.name || RPL_STATE.tournament.name || '';
       if (window.__cloud.role) { showCloudState(true); refreshCloudList(); return; }
       showCloudState(false);
-      let saved = ''; try { saved = sessionStorage.getItem('rplCloudPass') || ''; } catch (e) {}
+      let saved = ''; try { saved = localStorage.getItem('rplCloudPass') || ''; } catch (e) {}
       document.getElementById('cloudPass').value = saved;
       if (saved && cloudUrl()) cloudUnlock();
     }
@@ -4123,7 +4091,7 @@ async function downloadRoundImage(roundNumber, btn) {
 
     function cloudLock() {
       window.__cloud.pass = ''; window.__cloud.role = ''; window.__cloud.list = [];
-      try { sessionStorage.removeItem('rplCloudPass'); } catch (e) {}
+      try { localStorage.removeItem('rplCloudPass'); } catch (e) {}
       document.getElementById('cloudPass').value = '';
       showCloudState(false);
     }
@@ -4138,14 +4106,17 @@ async function downloadRoundImage(roundNumber, btn) {
       window.__cloud.pass = pass;
       try {
         const j = await cloudCall({ action: 'auth' });
-        if (!j.ok) throw new Error(j.error);
+        if (!j.ok) {
+          // the server refused this passcode, so forget it (a network failure keeps it for next time)
+          try { localStorage.removeItem('rplCloudPass'); } catch (e) {}
+          throw new Error(j.error);
+        }
         window.__cloud.role = j.role;
-        try { sessionStorage.setItem('rplCloudPass', pass); } catch (e) {}
+        try { localStorage.setItem('rplCloudPass', pass); } catch (e) {}
         showCloudState(true);
         refreshCloudList();
       } catch (err) {
         window.__cloud.pass = ''; window.__cloud.role = '';
-        try { sessionStorage.removeItem('rplCloudPass'); } catch (e) {}
         msg.textContent = err.message; msg.classList.remove('hidden');
       }
       btn.disabled = false;
