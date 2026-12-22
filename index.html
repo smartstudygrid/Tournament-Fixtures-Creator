@@ -791,6 +791,7 @@
     .swap-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
     .swap-actions{display:flex;gap:6px}
     .swap-btn{padding:6px 12px;border-radius:9px;border:1px solid rgba(232,185,60,.5);font-weight:700;font-size:11px}
+    .swap-fix:not(:disabled){background:linear-gradient(180deg,#F7DC8B,#E0AE33);color:#14100A;border-color:#8A6A1C}
     .swap-btn:disabled{opacity:.35;cursor:not-allowed}
     .pair-note{display:flex;gap:8px;margin-top:8px;padding-top:8px;border-top:1px solid rgba(232,185,60,.25);color:#FCA5A5}
     html.light .wk-card{background:#fff;border-color:#DCD2B8}
@@ -1190,7 +1191,8 @@
           <span id="swapHint"></span>
           <span class="swap-actions">
             <button type="button" id="swapCancelBtn" onclick="cancelTeamPick()" class="swap-btn hidden">Cancel</button>
-            <button type="button" id="swapUndoBtn" onclick="undoTeamSwap()" class="swap-btn" disabled><i class="ph-bold ph-arrow-counter-clockwise"></i> Undo swap</button>
+            <button type="button" id="fixLaterBtn" onclick="fixLaterWeeks()" class="swap-btn swap-fix" disabled><i class="ph-bold ph-magic-wand"></i> Fix later weeks</button>
+            <button type="button" id="swapUndoBtn" onclick="undoTeamSwap()" class="swap-btn" disabled><i class="ph-bold ph-arrow-counter-clockwise"></i> Undo</button>
           </span>
         </div>
         <div id="pairingNotice" class="pair-note hidden"></div>
@@ -2228,7 +2230,7 @@
       });
 
       RPL_STATE.fixtures = roundsList;
-      swapHistory.length = 0; pickedTeam = null;
+      swapHistory.length = 0; pickedTeam = null; RPL_STATE.editedThrough = null;
       RPL_STATE.scheduleSig = scheduleSignature();
       RPL_STATE.fixturesEdited = false;
       if (roundsList.length && roundsList[0].matches.length) {
@@ -2597,15 +2599,21 @@
       m.group = RPL_STATE.tournament.structure === 'groups' && m.homeTeam.group === m.awayTeam.group ? m.homeTeam.group : null;
     }
 
+    function markEdited(m) {
+      if (!RPL_STATE.editedThrough || m.rawDate > RPL_STATE.editedThrough) RPL_STATE.editedThrough = m.rawDate;
+    }
+
     function swapTeams(a, b) {
       const m1 = findMatch(a.id), m2 = findMatch(b.id);
       pickedTeam = null; dragTeam = null;
       if (!m1 || !m2 || m1.round !== m2.round) { renderFixtures(); return; }
       const snap = [m1, m2].map(m => ({ id: m.id, homeTeam: m.homeTeam, awayTeam: m.awayTeam, group: m.group }));
       const t1 = m1[a.side], t2 = m2[b.side];
+      const before = RPL_STATE.editedThrough;
       m1[a.side] = t2; m2[b.side] = t1;
       if (m1 !== m2) { setPool(m1); setPool(m2); }
-      swapHistory.push(snap);
+      swapHistory.push({ matches: snap, editedThrough: before });
+      markEdited(m1);
       RPL_STATE.fixturesEdited = true;
       renderFixtures(); renderRoster(); renderPoster();
       showToast(m1 === m2 ? 'Home and away swapped.' : `Swapped ${t1.name} and ${t2.name} in Week ${m1.round}.`, 'success');
@@ -2615,9 +2623,10 @@
       const snap = swapHistory.pop();
       if (!snap) return;
       pickedTeam = null;
-      snap.forEach(x => { const m = findMatch(x.id); if (m) { m.homeTeam = x.homeTeam; m.awayTeam = x.awayTeam; m.group = x.group; } });
+      RPL_STATE.editedThrough = snap.editedThrough;
+      snap.matches.forEach(x => { const m = findMatch(x.id); if (m) { m.homeTeam = x.homeTeam; m.awayTeam = x.awayTeam; m.group = x.group; } });
       renderFixtures(); renderRoster(); renderPoster();
-      showToast('Swap undone.', 'info');
+      showToast('Change undone.', 'info');
     }
 
     const pairKey = (a, b) => [a, b].sort().join('|');
@@ -2634,16 +2643,110 @@
       return out;
     }
 
-    function missingPairings() {
+    function requiredPairs() {
       const T = RPL_STATE.tournament, ts = RPL_STATE.teams, scope = T.matchScope || 'pool';
-      const have = new Set(RPL_STATE.fixtures.flatMap(r => r.matches).map(m => pairKey(m.homeTeam.id, m.awayTeam.id)));
       const out = [];
       for (let i = 0; i < ts.length; i++) for (let j = i + 1; j < ts.length; j++) {
         const a = ts[i], b = ts[j];
         if (T.structure === 'groups' && scope !== 'both' && (scope === 'pool') !== (a.group === b.group)) continue;
-        if (!have.has(pairKey(a.id, b.id))) out.push(`${a.name} v ${b.name}`);
+        out.push([a, b]);
       }
       return out;
+    }
+
+    function missingPairings() {
+      const have = new Set(RPL_STATE.fixtures.flatMap(r => r.matches).map(m => pairKey(m.homeTeam.id, m.awayTeam.id)));
+      return requiredPairs().filter(([a, b]) => !have.has(pairKey(a.id, b.id))).map(([a, b]) => `${a.name} v ${b.name}`);
+    }
+
+    /* The week that "Fix later weeks" keeps everything up to */
+    function lockedThrough() { return RPL_STATE.editedThrough || (RPL_STATE.fixtures[0] || {}).rawDate || ''; }
+
+    /* Puts each remaining pairing into a week so no team plays twice in it. Tries to leave matches where they are.
+       Returns { plan } or { plan: null, proven } where proven means no arrangement exists. */
+    function solveWeeks(pairs, weeks) {
+      let proven = true;
+      for (let attempt = 0; attempt < 25; attempt++) {
+        const free = weeks.map(w => w.matches.length), busy = weeks.map(() => new Set());
+        const todo = attempt ? shuffled(pairs) : [...pairs], plan = [];
+        let steps = 0;
+        const options = p => weeks.map((w, i) => i).filter(i => free[i] > 0 && !busy[i].has(p.a.id) && !busy[i].has(p.b.id));
+        const place = () => {
+          if (!todo.length) return true;
+          if (++steps > 20000) return false;
+          let best = -1, bestOpts = null;
+          for (let i = 0; i < todo.length; i++) {
+            const o = options(todo[i]);
+            if (!bestOpts || o.length < bestOpts.length) { best = i; bestOpts = o; if (o.length < 2) break; }
+          }
+          const [p] = todo.splice(best, 1);
+          const stay = i => (p.now.includes(i) ? 0 : 1);
+          for (const i of (attempt ? shuffled(bestOpts) : bestOpts).sort((x, y) => stay(x) - stay(y))) {
+            free[i]--; busy[i].add(p.a.id); busy[i].add(p.b.id); plan.push({ p, week: i });
+            if (place()) return true;
+            plan.pop(); free[i]++; busy[i].delete(p.a.id); busy[i].delete(p.b.id);
+            if (steps > 20000) break;
+          }
+          todo.splice(best, 0, p);
+          return false;
+        };
+        if (place()) return { plan };
+        if (steps <= 20000) return { plan: null, proven };   // searched everything
+        proven = false;
+      }
+      return { plan: null, proven };
+    }
+
+    function fixLaterWeeks() {
+      const through = lockedThrough();
+      const locked = RPL_STATE.fixtures.filter(r => r.rawDate <= through), later = RPL_STATE.fixtures.filter(r => r.rawDate > through);
+      const keptName = locked.length === 1 ? 'Week 1' : `Weeks 1–${locked.length}`;
+      const fail = why => showToast(`Can't fix it automatically: ${why} Nothing was changed.`, 'error');
+      if (!later.length) return fail('there are no weeks after the one you edited.');
+
+      // what the later weeks still have to cover, after what the kept weeks already play
+      const legs = RPL_STATE.tournament.doubleRoundRobin ? 2 : 1;
+      const played = {}, homes = {};
+      const note = (h, a) => { const k = pairKey(h.id, a.id); played[k] = (played[k] || 0) + 1; homes[k + '>' + h.id] = (homes[k + '>' + h.id] || 0) + 1; };
+      locked.forEach(r => r.matches.forEach(m => note(m.homeTeam, m.awayTeam)));
+      const pairs = [];
+      for (const [a, b] of requiredPairs()) {
+        const k = pairKey(a.id, b.id), left = legs - (played[k] || 0);
+        if (left < 0) return fail(`${a.name} v ${b.name} already meets too often in ${keptName}.`);
+        const now = later.map((w, i) => i).filter(i => later[i].matches.some(m => pairKey(m.homeTeam.id, m.awayTeam.id) === k));
+        for (let n = 0; n < left; n++) pairs.push({ a, b, k, now });
+      }
+      const slots = later.reduce((n, w) => n + w.matches.length, 0);
+      if (pairs.length !== slots) return fail(`the later weeks have ${slots} matches but ${pairs.length} pairings are still to be played. This happens after a cross-pool swap, or if matches were added or deleted.`);
+
+      const { plan, proven } = solveWeeks(pairs, later);
+      if (!plan) return fail(proven ? `no arrangement of the later weeks works with ${keptName} as ${locked.length === 1 ? 'it is' : 'they are'}.` : 'no working arrangement was found.');
+
+      const snap = [];
+      let changed = 0;
+      later.forEach((w, i) => {
+        const wanted = plan.filter(x => x.week === i).map(x => x.p);
+        const open = [];
+        // matches already right keep their time and ground
+        w.matches.forEach(m => {
+          const at = wanted.findIndex(p => p.k === pairKey(m.homeTeam.id, m.awayTeam.id));
+          if (at > -1) { wanted.splice(at, 1); note(m.homeTeam, m.awayTeam); } else open.push(m);
+        });
+        open.forEach(m => {
+          const p = wanted.shift();
+          // keep a team on the side it was on where possible; in double round robin, alternate home and away
+          let [h, a] = m.awayTeam.id === p.a.id || m.homeTeam.id === p.b.id ? [p.b, p.a] : [p.a, p.b];
+          if ((homes[p.k + '>' + h.id] || 0) > (homes[p.k + '>' + a.id] || 0)) [h, a] = [a, h];
+          snap.push({ id: m.id, homeTeam: m.homeTeam, awayTeam: m.awayTeam, group: m.group });
+          m.homeTeam = h; m.awayTeam = a; setPool(m); note(h, a); changed++;
+        });
+      });
+      if (!changed) { showToast('The later weeks already fit. Nothing to change.', 'info'); return; }
+      swapHistory.push({ matches: snap, editedThrough: RPL_STATE.editedThrough });
+      pickedTeam = null;
+      RPL_STATE.fixturesEdited = true;
+      renderFixtures(); renderRoster(); renderPoster();
+      showToast(`Fixed: ${changed} match${changed === 1 ? '' : 'es'} changed after ${keptName}. Press Undo to reverse it.`, 'success');
     }
 
     function refreshSwapBar() {
@@ -2657,6 +2760,10 @@
         : '<i class="ph-bold ph-arrows-left-right"></i> <b>Shuffle by hand:</b> drag a team onto another in the same week, or tap one and then the other.';
       document.getElementById('swapCancelBtn').classList.toggle('hidden', !m);
       document.getElementById('swapUndoBtn').disabled = !swapHistory.length;
+      const keep = RPL_STATE.fixtures.filter(r => r.rawDate <= lockedThrough()).length;
+      const fix = document.getElementById('fixLaterBtn');
+      fix.disabled = !(repeatMap().size || missingPairings().length);
+      fix.title = fix.disabled ? 'No repeated or missing pairings to fix' : `Keeps ${keep > 1 ? 'Weeks 1–' + keep : 'Week 1'} and rearranges the weeks after`;
       const miss = missingPairings(), note = document.getElementById('pairingNotice');
       note.classList.toggle('hidden', !miss.length);
       note.innerHTML = miss.length ? `<i class="ph-fill ph-warning"></i> <span><b>${miss.length} pairing${miss.length === 1 ? '' : 's'} not scheduled:</b> ${miss.slice(0, 6).map(esc).join(' · ')}${miss.length > 6 ? ` and ${miss.length - 6} more` : ''}</span>` : '';
@@ -2868,6 +2975,7 @@
       }
       const grouped = RPL_STATE.tournament.structure === 'groups';
       if (isNew) m = { id: 'm_x' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), matchNumber: 0, round: 0, scoreA: '', scoreB: '', winner: null, summary: '' };
+      const teamsChanged = isNew || m.homeTeam.id !== h.id || m.awayTeam.id !== a.id;
       m.homeTeam = h; m.awayTeam = a;
       m.group = grouped && h.group === a.group ? h.group : null;
       m.time = timeVal ? fmtTime(timeVal) : (m.time || '');
@@ -2875,6 +2983,7 @@
       if (pv !== (m.pitch || '')) m.pitchLocked = !!pv;   // typed by hand = locked from Randomize
       m.pitch = pv;
       if (isNew || m.rawDate !== dateVal) placeMatchOnDate(m, dateVal);
+      if (teamsChanged) markEdited(m);
       closeMatchEditModal();
       finishFixtureEdit((isNew ? 'Match added.' : `Match #${m.matchNumber} updated.`) + pitchNote, m);
     }
@@ -4117,7 +4226,7 @@ async function downloadRoundImage(roundNumber, btn) {
         if (!t.code) t.code = String(t.name || 'TEAM').slice(0, 3).toUpperCase();
       });
       RPL_STATE.fixtures = Array.isArray(d.fixtures) ? d.fixtures : [];
-      swapHistory.length = 0; pickedTeam = null;
+      swapHistory.length = 0; pickedTeam = null; RPL_STATE.editedThrough = d.editedThrough || null;
       const teamById = Object.fromEntries(RPL_STATE.teams.map(t => [t.id, t]));
       RPL_STATE.fixtures.forEach(r => r.matches.forEach(m => ['homeTeam', 'awayTeam'].forEach(k => {
         const t = m[k] && teamById[m[k].id];
